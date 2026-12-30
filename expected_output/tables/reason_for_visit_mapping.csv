@@ -1,0 +1,565 @@
+group,rvc_code,rvc_label,n
+abdominal_pain,1545,"Abdominal pain, cramps, spasms, NOS",1908
+abdominal_pain,1545,"Lower abdominal pain, cramps, spasms,",280
+abdominal_pain,1545,"Upper abdominal pain, cramps, spasms",202
+abdominal_pain,1545,"Stomach and abdominal pain, cramps an...",93
+altered_mental_status,5840,Unconscious on arrival,74
+altered_mental_status,5841,State of consciousness not specified,52
+altered_mental_status,5842,Altered level of consciousness,14
+altered_mental_status,1215,"Memory, disturbances of",3
+back_neck_pain,1905,"Back pain, ache, soreness, discomfort",755
+back_neck_pain,1910,"Low back pain, ache, soreness, discom...",378
+back_neck_pain,1900,"Neck pain, ache, soreness, discomfort",265
+back_neck_pain,1900,"Limitation of movement, stiffness of ...",13
+back_neck_pain,1900,"Lump, mass, tumor of neck",10
+back_neck_pain,1900,Swelling of neck,7
+back_neck_pain,1905,"Back cramps, contractures, spasms",6
+back_neck_pain,1905,"Lump, mass, tumor of back",4
+back_neck_pain,1905,Back symptoms,3
+back_neck_pain,1910,Low back symptoms,1
+back_neck_pain,1900,Neck symptoms,1
+back_neck_pain,1900,"Neck cramps, contractures, spasms",1
+back_neck_pain,1910,"Low back cramps, contractures, spasms",1
+cardiovascular_other,2510,Hypertension,202
+cardiovascular_other,1035,Edema,136
+cardiovascular_other,1260,Abnormal pulsations and palpitations,100
+cardiovascular_other,1260,Irregular heartbeat,58
+cardiovascular_other,1260,Increased heartbeat,42
+cardiovascular_other,2550,Other disease of circulatory system,40
+cardiovascular_other,2520,Other heart disease,35
+cardiovascular_other,1035,Symptoms of fluid abnormalities,21
+cardiovascular_other,1260,Decreased heartbeat,10
+cardiovascular_other,1035,"Excessive sweating, perspiration",6
+cardiovascular_other,5837,Cardiac arrest,6
+cardiovascular_other,2540,Varicose veins,5
+cardiovascular_other,2515,Ischemic heart disease,3
+cardiovascular_other,2505,Hypertension with involvement of targ...,2
+cardiovascular_other,1280,Other symptoms ref to the cardiovas/l...,2
+cardiovascular_other,1280,Poor circulation,2
+cardiovascular_other,1280,"Flushed, blushing",2
+cardiovascular_other,1035,Excessive thirst,1
+cardiovascular_other,1280,"Pallor, paleness",1
+cardiovascular_other,2535,"Phlebitis, thrombophlebitis",1
+cardiovascular_other,1270,Other symptoms of the heart,1
+care_related,5930,Surgical Complications due to any imp...,164
+care_related,4115,"Medication, other and unspecified kinds",150
+care_related,4555,"Suture - insertion, removal",112
+care_related,6100,For results of blood glucose tests,100
+care_related,4605,"Medical counseling, NOS",89
+care_related,4205,Postoperative visit,54
+care_related,6700,For other and unspecified test results,49
+care_related,4735,Police involvement in outpatient visi...,49
+care_related,4800,"Progress visit, NOS",37
+care_related,4560,Other specific therapeutic procedures...,31
+care_related,6110,For other findings of blood tests,31
+care_related,3100,General medical examination,30
+care_related,3405,Exposure to venereal disease,26
+care_related,5905,Adverse effect of medication,25
+care_related,4500,Tube insertion,18
+care_related,7140,Other reason for visit required by party,17
+care_related,4525,Kidney dialysis,17
+care_related,4510,Urinary tract instrumentation and cat...,15
+care_related,3315,Blood test for venereal disease,14
+care_related,3370,Other and unspecified diagnostic tests,14
+care_related,3240,Other special examination,13
+care_related,3415,Exposure to bodily fluids of another ...,12
+care_related,3320,Blood pressure test,10
+care_related,7100,Physical examination required for emp...,10
+care_related,3315,Other blood test,10
+care_related,4111,Noncompliance with medication therapy,10
+care_related,4545,"Dressing, bandage - application, change",10
+care_related,4735,Legal problems,8
+care_related,4520,Minor surgery,7
+care_related,3400,Prophylactic inoculations,6
+care_related,4540,"Cast, splint - application, removal",6
+care_related,3345,Diagnostic radiology,6
+care_related,4740,Other social problems,6
+care_related,6500,For results of EKG,5
+care_related,6400,For radiological findings,4
+care_related,4110,Injections,3
+care_related,4410,Psychotherapy,3
+care_related,3409,Exposure to human immunodeficiency vi...,3
+care_related,4507,"IV therapy, infusion",3
+care_related,3410,Exposure to other infectious diseases,3
+care_related,4100,Allergy medication,2
+care_related,4200,Preoperative visit for specified/unsp...,2
+care_related,3235,Heart examination,2
+care_related,4415,Radiation therapy,2
+care_related,7137,Direct admission to hospital,2
+care_related,4425,Chemotherapy,2
+care_related,3350,"EKG, ECG, electrocardiogram, treadmil...",2
+care_related,4529,Internal prosthetic device,2
+care_related,3310,Glucose level determination,1
+care_related,4565,"Transplant, NOS",1
+care_related,4715,Other problems of family relationship,1
+care_related,3370,Heart catheterization,1
+care_related,7100,Physical examination required for sch...,1
+care_related,4725,Occupational problems,1
+care_related,4515,Fitting glasses and contact lenses,1
+care_related,7131,Worker's Compensation examination,1
+chest_pain,1050,Chest pain,1383
+chest_pain,1050,"Chest discomfort, pressure, tightness",103
+chest_pain,1050,Chest pain and related symptoms,6
+chest_pain,1050,Burning sensation in the chest,6
+chest_pain,1265,Heart pain,1
+cough_uri,1440,Cough,644
+cough_uri,1455,Throat soreness,345
+cough_uri,1445,"Head cold, upper respiratory infectio...",81
+cough_uri,1450,Flu,64
+cough_uri,1400,Nasal congestion,63
+cough_uri,1455,Throat pain,35
+cough_uri,1470,Coughing up blood,32
+cough_uri,1470,Excessive sputum,32
+cough_uri,1475,Congestion in chest,25
+cough_uri,1455,Throat lump or mass,8
+cough_uri,1455,Throat swelling,8
+cough_uri,1460,Symptoms referable to tonsils,7
+cough_uri,2600,Upper respiratory infections except t...,5
+cough_uri,2610,Bronchitis,5
+cough_uri,1455,Symptoms referable to throat,3
+cough_uri,1450,General viral infection,2
+cough_uri,1455,"Throat irritation, scratch, tickle",2
+dizziness_syncope,1225,Vertigo - dizziness,508
+dizziness_syncope,1030,Fainting (syncope),206
+dyspnea,1415,Shortness of breath,816
+dyspnea,1420,Labored or difficult breathing (dyspnea),201
+dyspnea,2625,Asthma,84
+dyspnea,1425,Wheezing,26
+dyspnea,2640,Other respiratory diseases,26
+dyspnea,1430,"Breathing problems, NEC",16
+dyspnea,2630,Pneumonia,14
+dyspnea,5836,Respiratory arrest,1
+eye_ent_dental,1500,Toothache,280
+eye_ent_dental,1355,"Earache, pain",200
+eye_ent_dental,1320,Eye pain,114
+eye_ent_dental,1405,Nosebleed (epistaxis),83
+eye_ent_dental,1330,Abnormal color of eyes,43
+eye_ent_dental,1335,Other and unspecified symptoms refera...,29
+eye_ent_dental,1510,"Mouth pain, burning, soreness",24
+eye_ent_dental,1410,Sinus pain and pressure,21
+eye_ent_dental,1510,Symptoms referable to mouth,21
+eye_ent_dental,1305,Diminished vision,18
+eye_ent_dental,1335,Swelling of eyes,15
+eye_ent_dental,1515,"Tongue inflammation, infection, swelling",14
+eye_ent_dental,1365,Other and unspecified symptoms refera...,14
+eye_ent_dental,1500,Symptoms of teeth and gums,14
+eye_ent_dental,1505,Symptoms referable to lips,14
+eye_ent_dental,1305,Vision dysfunctions,13
+eye_ent_dental,1405,Other symptoms of nose,13
+eye_ent_dental,1310,Discharge from eye,11
+eye_ent_dental,1320,Abnormal sensations of the eye,11
+eye_ent_dental,1410,"Sinus inflammation, infection",10
+eye_ent_dental,1410,Sinus congestion,10
+eye_ent_dental,1320,Eye itching,9
+eye_ent_dental,1510,"Mouth ulcer, sore",8
+eye_ent_dental,1360,Plugged feeling in ear,8
+eye_ent_dental,1345,Diminished hearing,7
+eye_ent_dental,1355,Ear infection,7
+eye_ent_dental,1340,"Infection, inflammation, swelling of ...",7
+eye_ent_dental,1305,Double vision (diplopia),7
+eye_ent_dental,1315,Pinkeye,6
+eye_ent_dental,1305,Blindness and half vision,6
+eye_ent_dental,1335,Contact lens problems,5
+eye_ent_dental,2400,Inflammatory diseases of the eye,5
+eye_ent_dental,1405,Inflammation and swelling of nose,4
+eye_ent_dental,1315,Eye infection and inflammation,4
+eye_ent_dental,1345,Extraneous hearing,4
+eye_ent_dental,1350,Discharge from ear,3
+eye_ent_dental,1410,Sinus problems,3
+eye_ent_dental,1480,"Hoarseness, loss of voice",3
+eye_ent_dental,1500,Gum pain,3
+eye_ent_dental,2455,Other diseases of the ear,3
+eye_ent_dental,1340,Symptoms of eyelids,3
+eye_ent_dental,1501,"Symptoms of the jaw, swelling",2
+eye_ent_dental,1501,"Symptoms of the jaw, NOS",2
+eye_ent_dental,1435,Sneezing,2
+eye_ent_dental,1320,Eye burning,2
+eye_ent_dental,1310,Discharge from eye--bleeding,2
+eye_ent_dental,1515,Tongue pain,2
+eye_ent_dental,1505,Cold sore,2
+eye_ent_dental,1305,Extraneous vision,1
+eye_ent_dental,1515,Tongue bleeding,1
+eye_ent_dental,1345,Hearing dysfunctions,1
+eye_ent_dental,1365,Growths or mass of ears,1
+eye_ent_dental,1350,Bleeding of ear,1
+eye_ent_dental,1320,Eye strain,1
+eye_ent_dental,1310,"Discharge from eye--tearing, watering...",1
+eye_ent_dental,2450,Otitis media,1
+eye_ent_dental,1501,"Symptoms of the jaw, lump or mass",1
+eye_ent_dental,2415,Glaucoma,1
+eye_ent_dental,1325,Deviation of eyes,1
+eye_ent_dental,1510,Mouth bleeding,1
+fall_trauma,5810,"Accident, NOS",504
+fall_trauma,5805,"Motor vehicle accident, type of injur...",416
+fall_trauma,5505,"Injury, other and unspecified of head...",273
+fall_trauma,5575,"Injury, multiple or unspecified",119
+fall_trauma,5815,"Violence, NOS",109
+fall_trauma,5515,"Injury, other and unspecified, of back",31
+fall_trauma,5035,Fracture/dislocation of arm,18
+fall_trauma,5525,"Injury, other and unspecified, of hip",13
+fall_trauma,5520,"Injury, other and unspecified, of che...",10
+fall_trauma,5830,Rape,10
+fall_trauma,5815,Gunshot wound,9
+fall_trauma,5045,Fracture/dislocation of hand and fingers,9
+fall_trauma,5020,Fracture/dislocation of leg,6
+fall_trauma,5030,Fracture/dislocation of foot and toes,6
+fall_trauma,5015,"Fracture/dislocation of trunk area, e...",5
+fall_trauma,5025,Fracture/dislocation of ankle,4
+fall_trauma,5005,Fracture/dislocation of head and face,4
+fall_trauma,5010,Fracture/dislocation of spinal column,3
+fall_trauma,5040,Fracture/dislocation of wrist,2
+fall_trauma,5815,Battered spouse,2
+fall_trauma,5830,Sexual abuse,1
+fever,1010,Fever,252
+fever,1005,Chills,19
+fever,1012,Feeling cold,4
+fever,1012,Feeling hot,1
+gi_other,1590,Constipation,75
+gi_other,1605,Anal-rectal bleeding,68
+gi_other,1580,Blood in stool (melena),55
+gi_other,1520,Difficulty in swallowing (dysphagia),31
+gi_other,1580,Vomiting blood (hematemesis),30
+gi_other,1605,Anal-rectal pain,25
+gi_other,2545,Hemorrhoids,22
+gi_other,2665,Diseases of the intestine and peritoneum,18
+gi_other,2670,"Diseases of the liver, gallbladder, a...",17
+gi_other,2660,Hernia of abdominal cavity,17
+gi_other,1580,Gastrointestinal bleeding,13
+gi_other,1535,Heartburn and indigestion (dyspepsia),12
+gi_other,1615,Other and unspecified symptoms refera...,10
+gi_other,2675,Dental abscess,10
+gi_other,1565,"Abdominal distention, fullness, NOS",9
+gi_other,1600,"Changes in size, color, shape, or odo...",9
+gi_other,1565,"Abdominal swelling, NOS",8
+gi_other,2650,"Diseases of the esophagus, stomach, a...",7
+gi_other,1565,Abdominal mass or tumor,6
+gi_other,1570,Decreased appetite,5
+gi_other,2675,Other diseases of digestive system,4
+gi_other,1600,Other symptoms or changes in bowel fu...,4
+gi_other,1610,Jaundice,3
+gi_other,1610,"Symptoms of liver, gallbladder, and b...",3
+gi_other,1585,Flatulence,2
+gi_other,2675,Dental cavities,2
+gi_other,1540,Gastrointestinal infection,2
+gi_other,1605,Symptoms referable to anus-rectum,1
+gi_other,1610,"Pain of liver, gallbladder, and bilia...",1
+gi_other,1565,Change in abdominal size,1
+gi_other,2675,Temperomandibular joint (TMJ) pain,1
+gi_other,1570,Excessive appetite,1
+gi_other,2675,Canker sore,1
+gi_other,2655,"Appendicitis, all types",1
+gi_other,1600,Incontinence of stool,1
+headache,1210,"Headache, pain in head",770
+headache,2365,Migraine headache,125
+limb_pain,1055,"Side pain, flank pain",467
+limb_pain,1920,"Leg pain, ache, soreness, discomfort",394
+limb_pain,1925,"Knee pain, ache, soreness, discomfort",334
+limb_pain,1935,"Foot and toe pain, ache, soreness, di...",322
+limb_pain,1940,"Shoulder pain, ache, soreness, discom...",276
+limb_pain,1945,"Arm pain, ache, soreness, discomfort",186
+limb_pain,1915,"Hip pain, ache, soreness, discomfort",176
+limb_pain,1960,"Hand and finger pain, ache, soreness,...",172
+limb_pain,1060,"Pain, unspecified",171
+limb_pain,1930,"Ankle pain, ache, soreness, discomfort",147
+limb_pain,1955,"Wrist pain, ache, soreness, discomfort",109
+limb_pain,1055,Facial pain,104
+limb_pain,1055,Rib pain,102
+limb_pain,1920,Swelling of leg,101
+limb_pain,1055,Groin pain,69
+limb_pain,1950,"Elbow pain, ache, soreness, discomfort",45
+limb_pain,1960,Swelling of hand and finger,39
+limb_pain,1935,Swelling of foot and toe,38
+limb_pain,1055,"Pain, specified site not referable to...",25
+limb_pain,1060,"Cramps, spasms, site unspecified",15
+limb_pain,1945,Swelling of arm,14
+limb_pain,1920,Weakness of leg,13
+limb_pain,1965,"Unspecified muscle pain, ache, sorene...",12
+limb_pain,1925,Swelling of knee,12
+limb_pain,1920,Leg symptoms,10
+limb_pain,1970,"Unspecified joint pain, ache, sorenes...",10
+limb_pain,1965,"Unspecified muscle cramps, contractur...",9
+limb_pain,1980,Other musculoskeletal symptoms,9
+limb_pain,1930,Swelling of ankle,9
+limb_pain,1920,"Leg cramps, contractures, spasms",8
+limb_pain,1925,Knee symptoms,8
+limb_pain,1935,Foot and toe symptoms,7
+limb_pain,1960,Hand and finger symptoms,6
+limb_pain,2910,Other musculoskeletal or connective t...,6
+limb_pain,1945,Arm symptoms,5
+limb_pain,2900,Arthritis,4
+limb_pain,1920,"Limitation of movement, stiffness of leg",4
+limb_pain,1945,"Lump, mass, tumor of arm",4
+limb_pain,1915,Hip symptoms,4
+limb_pain,1945,"Limitation of movement, stiffness of arm",3
+limb_pain,1920,"Lump, mass, tumor of leg",3
+limb_pain,2905,Nonarticular rheumatism,3
+limb_pain,1970,Swelling of unspecified joints,3
+limb_pain,1925,"Limitation of movement, stiffness of ...",3
+limb_pain,1960,"Lump, mass, tumor of hand and finger",3
+limb_pain,1950,Swelling of elbow,3
+limb_pain,1965,Symptoms of unspecified muscles,2
+limb_pain,1945,Weakness of arm,2
+limb_pain,1955,Wrist symptoms,2
+limb_pain,1955,Swelling of wrist,2
+limb_pain,1925,Weakness of knee,2
+limb_pain,1930,Ankle symptoms,1
+limb_pain,1965,Weakness of unspecified muscles,1
+limb_pain,1950,"Lump, mass, tumor of elbow",1
+limb_pain,1915,"Lump, mass, tumor of hip",1
+limb_pain,1935,"Lump, mass, tumor of foot and toe",1
+limb_pain,1960,"Limitation of movement, stiffness of ...",1
+limb_pain,1940,Swelling of shoulder,1
+limb_pain,1940,Shoulder symptoms,1
+limb_pain,1060,"Pain and related symptoms, generalize...",1
+limb_pain,1930,Weakness of ankle,1
+limb_pain,1060,"Stiffness, site unspecified",1
+limb_pain,1950,Elbow symptoms,1
+limb_pain,1955,"Wrist cramps, contractures, spasms",1
+minor_injury,5225,Laceration/cut of upper extremity,321
+minor_injury,5570,"Injury, other and unspecified, of han...",169
+minor_injury,5755,Insect bite,149
+minor_injury,5545,"Injury, other and unspecified, of foo...",108
+minor_injury,5210,Laceration/cut of facial area,92
+minor_injury,5540,"Injury, other and unspecified, of ankle",88
+minor_injury,5760,"Animal, human bite",85
+minor_injury,5535,"Injury, other and unspecified, of knee",64
+minor_injury,5550,"Injury, other and unspecified, of sho...",64
+minor_injury,5220,Laceration/cut of lower extremity,62
+minor_injury,5205,Laceration/cut of head and neck area,62
+minor_injury,5565,"Injury, other and unspecified, of wrist",46
+minor_injury,5555,"Injury, other and unspecified, of arm",45
+minor_injury,5715,"Burn, all degrees, to extremities",43
+minor_injury,5530,"Injury, other and unspecified, of leg",38
+minor_injury,5230,"Laceration/cut, site unspecified",37
+minor_injury,5510,"Injury, other and unspecified, of eye",32
+minor_injury,5600,Foreign body in eye,30
+minor_injury,5405,"Contusions/abrasions/bruises of head,...",29
+minor_injury,5615,Foreign body in digestive tract,28
+minor_injury,5620,Foreign body in other and unspecified...,25
+minor_injury,5610,Foreign body in skin,21
+minor_injury,5120,Sprain and strain of ankle,19
+minor_injury,5325,"Puncture wound, site unspecified",17
+minor_injury,5560,"Injury, other and unspecified, of elbow",17
+minor_injury,5705,"Burn, all degrees, to head, neck, and...",16
+minor_injury,5215,Laceration/cut of trunk area,13
+minor_injury,5420,Contusions/abrasions/bruises of lower...,12
+minor_injury,5430,"Contusion/abrasion/bruise, site unspe...",12
+minor_injury,5320,Puncture wound of upper extremity,11
+minor_injury,5315,Puncture wound of lower extremity,9
+minor_injury,5425,Contusions/abrasions/bruises of upper...,9
+minor_injury,5415,Contusions/abrasions/bruises of trunk...,8
+minor_injury,5130,"Sprain or strain, other and unspecified",7
+minor_injury,5720,"Burn, all degrees, to site unspecified",6
+minor_injury,5115,Sprain and strain of knee,5
+minor_injury,5105,"Sprain and strain of cervical spine, ...",4
+minor_injury,5710,"Burn, all degrees, to trunk area",4
+minor_injury,5750,"Sunburn, windburn",3
+minor_injury,5616,Foreign body in respiratory tract,2
+minor_injury,5125,Sprain and strain of wrist,2
+minor_injury,5410,Contusions/abrasions/bruises of eye,2
+minor_injury,5310,Puncture wound of trunk area,1
+minor_injury,5110,Sprain and strain of back,1
+minor_injury,5305,"Puncture wound of head, neck and faci...",1
+nausea_vomiting,1525,Nausea,456
+nausea_vomiting,1530,Vomiting,345
+nausea_vomiting,1595,Diarrhea,143
+neurological_other,1205,Convulsions,196
+neurological_other,1220,Loss of feeling (anesthesia),121
+neurological_other,1240,Other symptoms referable to the nervo...,68
+neurological_other,2525,Cerebrovascular disease,43
+neurological_other,1200,Abnormal involuntary movements,43
+neurological_other,1220,Abnormal sensation (paresthesia),40
+neurological_other,1235,Slurring,17
+neurological_other,1235,"Disorders of speech, speech disturbance",15
+neurological_other,2370,Other and unspecified diseases of the...,9
+neurological_other,2360,Epilepsy,5
+neurological_other,2350,Multiple sclerosis,4
+neurological_other,1220,Disturbances of sensation,2
+neurological_other,1207,"Symptoms of head, NEC",1
+other,1095,Disorders of motor functions,161
+other,1090,"Allergy, NOS",101
+other,2215,"Other endocrine, nutritional, and met...",55
+other,5900,"Ingestion, inhalation, or exposure to...",34
+other,2250,Anemia,34
+other,,Blank,27
+other,8998,Inadequate data base,25
+other,1070,"Bleeding, multiple or unspecified sites",20
+other,2205,Diabetes mellitus,13
+other,2210,"Gout, hyperuricemia",10
+other,2035,Other and unspecified infectious and ...,10
+other,2145,Other benign neoplasms,9
+other,2025,Fungus infections (mycoses),8
+other,1485,Other symptoms referable to the respi...,8
+other,1065,"Tumor or mass, site unspecified",7
+other,2015,Viral diseases,7
+other,2031,"Sepsis, septicemia",7
+other,8997,Entry of 'none' or 'no complaint',6
+other,2020,Venereal diseases,6
+other,8990,"Problems, complaints, NEC",6
+other,1046,"Symptoms of face, not elsewhere class...",5
+other,2105,"Cancer, respiratory tract",5
+other,1045,Weight loss,5
+other,5900,Accidental poisoning,4
+other,2130,Other malignant neoplasms,4
+other,2201,Diabetic skin ulcer (wound check),4
+other,1085,General or unspecified nonviral infec...,4
+other,5800,Late effects of an old injury,3
+other,5920,Adverse effects of environment,3
+other,1275,Swollen or enlarged glands,3
+other,2010,Streptococcal infection,3
+other,1040,Weight gain,3
+other,8999,Illegible entry,3
+other,1075,Lack of growth,3
+other,2030,Parasitic diseases,3
+other,1065,"Internal mass, NOS",2
+other,2255,Other diseases of blood and blood-for...,2
+other,5925,"Adverse effects, other and unspecified",2
+other,2950,Congenital anomalies of heart and cir...,2
+other,1485,Lung pain,2
+other,2115,"Cancer, breast",2
+other,2960,Other and unspecified congenital anom...,1
+other,2140,Fibroids and other uterine neoplasms,1
+other,8991,Patient unable to speak English,1
+other,2125,"Cancer, male genital tract",1
+other,2135,"Hodgkin's disease, lymphomata, leukemias",1
+other,1066,"Lesion, Internal, NOS (excludes brain and skin)",1
+other,2100,"Cancer, gastrointestinal tract",1
+other,2110,"Cancer, skin and subcutaneous tissues",1
+pregnancy_gyn,1755,Uterine and vaginal bleeding,179
+pregnancy_gyn,1790,Pain during pregnancy,109
+pregnancy_gyn,1790,Symptoms of onset of labor,96
+pregnancy_gyn,1790,Problems of pregnancy,94
+pregnancy_gyn,1790,"Spotting, bleeding during pregnancy",74
+pregnancy_gyn,2735,Diagnosed complications of pregnancy ...,66
+pregnancy_gyn,1775,Pelvic pain,60
+pregnancy_gyn,1760,Vaginal discharge,48
+pregnancy_gyn,3205,"Prenatal examination, routine",43
+pregnancy_gyn,1800,Pain or soreness of breast,21
+pregnancy_gyn,1765,Vaginal pain,19
+pregnancy_gyn,3200,"Pregnancy, unconfirmed",16
+pregnancy_gyn,1755,Intermenstrual bleeding (metrorrhagia),13
+pregnancy_gyn,1765,"Vaginal itching, burning",11
+pregnancy_gyn,1805,Lump or mass of breast,9
+pregnancy_gyn,1791,Postpartum problems,8
+pregnancy_gyn,1765,Other vaginal symptoms,7
+pregnancy_gyn,1770,"Vulvar itching and irritation, swelling",5
+pregnancy_gyn,1795,Other symptoms referable to the femal...,5
+pregnancy_gyn,1810,Other symptoms referable to breast,4
+pregnancy_gyn,1775,Pelvic symptoms,4
+pregnancy_gyn,3510,Contraceptive device,4
+pregnancy_gyn,1745,Painful menstruation (dysmenorrhea),4
+pregnancy_gyn,1740,Excessively heavy (menorrhagia) menst...,4
+pregnancy_gyn,2730,Other diseases of female reproductive...,3
+pregnancy_gyn,2725,"Cervicitis, vaginitis",3
+pregnancy_gyn,1775,Pelvic pressure or dropping sensation,3
+pregnancy_gyn,2715,Fibrocystic and other diseases of breast,2
+pregnancy_gyn,3505,Contraceptive medication,2
+pregnancy_gyn,1745,"Menstrual symptoms, other and unspeci...",2
+pregnancy_gyn,1770,"Vulvar mass, lump",2
+pregnancy_gyn,1750,Vasomotor symptoms-hot flashes,1
+pregnancy_gyn,1740,"Abnormal material in menstrual flow, ...",1
+pregnancy_gyn,1765,Vaginal infection,1
+pregnancy_gyn,1735,Unpredictable menstrual interval,1
+pregnancy_gyn,1810,Postpartum problems of breast,1
+pregnancy_gyn,1755,Postmenopausal bleeding,1
+pregnancy_gyn,1730,Absence of menstruation (amenorrhea),1
+pregnancy_gyn,1750,Menopausal symptoms,1
+psychiatric_substance,1165,Oth symptoms/problems relat to psycho...,469
+psychiatric_substance,5915,Adverse effect of alcohol,159
+psychiatric_substance,1100,Anxiety and nervousness,150
+psychiatric_substance,3130,General psychiatric or psychological ...,140
+psychiatric_substance,1110,Depression,113
+psychiatric_substance,5910,Adverse effect of drug abuse,102
+psychiatric_substance,1155,Delusions or hallucinations,68
+psychiatric_substance,1130,Behavioral disturbances,54
+psychiatric_substance,5820,"Overdose, intentional",49
+psychiatric_substance,1145,Alcohol-related problems,45
+psychiatric_substance,2300,Organic psychoses,44
+psychiatric_substance,2305,Functional psychoses,39
+psychiatric_substance,1130,Hostile behavior,31
+psychiatric_substance,5820,Suicide attempt,30
+psychiatric_substance,1150,Abnormal drug usage,28
+psychiatric_substance,4518,Detoxification,21
+psychiatric_substance,4518,Alcohol detoxification,20
+psychiatric_substance,1135,Insomnia,15
+psychiatric_substance,4518,Drug detoxification,10
+psychiatric_substance,2320,Alcoholism,8
+psychiatric_substance,2321,Drug dependence,7
+psychiatric_substance,2330,Other and unspecified mental disorders,6
+psychiatric_substance,5818,Intentional self-mutilation,6
+psychiatric_substance,1130,Antisocial behavior,5
+psychiatric_substance,1130,Temper problems,5
+psychiatric_substance,1115,Anger,5
+psychiatric_substance,1105,Fears and phobias,5
+psychiatric_substance,2310,Neuroses,4
+psychiatric_substance,1135,Sleepiness (hypersomnia),4
+psychiatric_substance,1150,"Substance abuse, NOS",3
+psychiatric_substance,1160,Impotence,2
+psychiatric_substance,1135,Disturbances of sleep,2
+psychiatric_substance,1120,Problems with identity and self-esteem,2
+psychiatric_substance,2325,Mental retardation,1
+psychiatric_substance,1135,Sleep apnea,1
+psychiatric_substance,2315,Personality and character disorders,1
+psychiatric_substance,1125,Restlessness,1
+psychiatric_substance,1130,Hysterical behavior,1
+skin,1860,Skin rash,250
+skin,2800,"Carbuncle, furuncle, boil, cellulitis...",246
+skin,1835,Discoloration or abnormal pigmentation,42
+skin,1865,Skin lesion,41
+skin,2825,Other diseases of the skin,33
+skin,1870,Skin itching,33
+skin,1840,"Infections of skin, NOS",27
+skin,1880,Other symptoms referable to skin,16
+skin,1840,"Infection of skin of leg, foot, or toe",15
+skin,1855,Other growths of skin,15
+skin,1875,Swelling of skin,14
+skin,1840,"Infection of skin of arm, hand, or fi...",14
+skin,1870,"Skin irritations, NEC",10
+skin,1885,Ingrown nails,5
+skin,1830,Acne or pimples,4
+skin,1895,Navel problems,3
+skin,2815,"Eczema and dermatitis, NOS",2
+skin,1870,Skin pain,2
+skin,1880,"Dryness, peeling, scaliness, roughnes...",2
+skin,1840,Infection of skin of head or neck area,2
+skin,1890,Itching of scalp,2
+skin,1890,Symptoms referable to hair and scalp,2
+skin,1885,Infected nails,1
+skin,1860,Diaper rash,1
+skin,1885,Symptoms referable to nails,1
+urinary_genital,1650,Painful urination,140
+urinary_genital,1640,Blood in urine (hematuria),80
+urinary_genital,1660,Retention of urine,67
+urinary_genital,1675,"Urinary tract infection, NOS",53
+urinary_genital,1715,"Pain, aching, tenderness of the scrot...",39
+urinary_genital,2705,Urinary tract disease except cystitis,39
+urinary_genital,1645,Frequency and urgency of urination,39
+urinary_genital,1660,Other urinary dysfunctions,32
+urinary_genital,1700,Symptoms of penis,19
+urinary_genital,1705,Penile discharge,16
+urinary_genital,1670,Kidney pain,13
+urinary_genital,1665,Bladder infection,13
+urinary_genital,1715,"Swelling, inflammation of the scrotum...",9
+urinary_genital,1680,Other symptoms referable to urinary t...,9
+urinary_genital,1700,"Pain, aching, soreness, tenderness, p...",8
+urinary_genital,1665,Bladder pain,6
+urinary_genital,1640,Unusual color or odor of urine,5
+urinary_genital,1655,"Involuntary urination, can't hold uri...",4
+urinary_genital,1720,Other symptoms of male reproductive s...,4
+urinary_genital,1700,"Lumps, bumps, growths, warts of penis",3
+urinary_genital,2710,Diseases of the male genital organs,2
+urinary_genital,1665,Symptoms of bladder,2
+urinary_genital,1700,"Infection, inflammation, swelling of ...",2
+urinary_genital,1715,Symptoms of the scrotum and testes,2
+urinary_genital,2736,"Other diseases genitourinary system, NEC",1
+urinary_genital,1660,Large volume of urine,1
+urinary_genital,1660,Urinary hesitancy,1
+urinary_genital,1640,Abnormalities of urine,1
+urinary_genital,1715,"Growths, warts, lumps, bumps of the s...",1
+urinary_genital,1670,Symptoms of the kidneys,1
+urinary_genital,1670,Kidney infection,1
+urinary_genital,1660,Small volume of urine,1
+weakness,1020,General weakness,319
+weakness,1015,"Tiredness, exhaustion",77
+weakness,1025,General ill feeling,66
+weakness,1230,Weakness (neurologic),44

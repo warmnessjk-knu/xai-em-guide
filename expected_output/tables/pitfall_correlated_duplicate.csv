@@ -1,0 +1,7 @@
+model,feature,method,value
+Original model,Heart rate,SHAP (mean |value|),0.154402425974181
+With duplicate,Heart rate,SHAP (mean |value|),0.092356292499615
+With duplicate,"Heart rate, duplicate",SHAP (mean |value|),0.0751918360777842
+Original model,Heart rate,Permutation (drop in AUROC),0.00920852890393678
+With duplicate,Heart rate,Permutation (drop in AUROC),0.00388632434731384
+With duplicate,"Heart rate, duplicate",Permutation (drop in AUROC),0.00119381158849627

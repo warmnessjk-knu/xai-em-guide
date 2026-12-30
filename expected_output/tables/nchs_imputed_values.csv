@@ -1,0 +1,5 @@
+partition,n,age_imputed,age_imputed_pct,sex_imputed,sex_imputed_pct
+train,26945,1,0.004,42,0.156
+valid,15198,2,0.013,27,0.178
+test,14218,12,0.084,17,0.12
+all,56361,15,0.027,86,0.153

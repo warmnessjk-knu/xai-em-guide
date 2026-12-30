@@ -1,0 +1,4 @@
+partition,years,hospital_years,n,admitted,admitted_pct
+train,2016-2017,431,26945,3865,14.3
+valid,2018,225,15198,2653,17.5
+test,2019,206,14218,2382,16.8

@@ -1,0 +1,4 @@
+feature,label,region,n_visits,n_measured,pct_of_measured
+temperature_c,Temperature (°C),below 36.0,281,14173,2
+sbp,Systolic BP (mmHg),210 or higher,117,14410,0.8
+heartrate,Heart rate (/min),below 55,191,13986,1.4

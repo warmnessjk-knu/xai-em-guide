@@ -1,0 +1,9 @@
+quantity,value
+"TreeSHAP baseline, log-odds",-1.80365335941315
+"TreeSHAP baseline, as a probability",0.141406925496064
+"admitted, explained visits (proportion)",0.174562442426635
+"mean predicted probability, explained visits",0.158329728070065
+"median predicted probability, explained visits",0.090905149562279
+"mean predicted log-odds, explained visits",-2.25705771512505
+number of explained visits,15198
+largest absolute difference between baseline + contributions and the predicted log-odds,6.66908454149962e-06

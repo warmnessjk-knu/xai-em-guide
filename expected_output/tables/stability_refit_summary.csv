@@ -1,0 +1,4 @@
+quantity,original,lowest,median,highest
+"predicted probability, patient A",0.89040540105659,0.804973065853119,0.901968449354172,0.96567165851593
+"predicted probability, patient B",0.413698784453537,0.297311812639236,0.471530318260193,0.700737118721008
+"Spearman rho of the global importance ranking, refit vs original model",1,0.81978021978022,0.934065934065934,0.978021978021978

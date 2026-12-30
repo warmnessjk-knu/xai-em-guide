@@ -1,0 +1,10 @@
+code,meaning,used_as,all,train,valid,test
+-9,Blank,missing,1523,600,394,529
+-8,Unknown,missing,10774,4975,3147,2652
+0,No triage for this visit but ESA does conduct triage,missing,1438,454,392,592
+1,Immediate,triage level,473,167,144,162
+2,Emergent,triage level,5673,2551,1595,1527
+3,Urgent,triage level,20982,9942,5617,5423
+4,Semi-urgent,triage level,11129,5980,2728,2421
+5,Nonurgent,triage level,1651,951,386,314
+7,Visit occurred in ESA that does not conduct nursing triage,missing,2718,1325,795,598

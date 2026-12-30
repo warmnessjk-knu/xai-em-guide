@@ -1,0 +1,25 @@
+group,label,n,pct,admitted_pct
+limb_pain,Limb or other pain,3490,13,7
+abdominal_pain,Abdominal pain,2483,9.2,15.4
+minor_injury,Minor injury,1819,6.8,2.9
+psychiatric_substance,Psychiatric or substance,1656,6.1,33.8
+fall_trauma,Trauma,1554,5.8,9.7
+chest_pain,Chest pain,1499,5.6,22.3
+back_neck_pain,Back or neck pain,1445,5.4,5.5
+cough_uri,Cough or upper airway,1361,5.1,6.1
+care_related,"Medication, test, follow-up",1204,4.5,16.1
+dyspnea,Dyspnea,1184,4.4,35.7
+eye_ent_dental,"Eye, ear, nose, mouth",1103,4.1,1.8
+nausea_vomiting,"Nausea, vomiting, diarrhea",944,3.5,15.9
+pregnancy_gyn,Pregnancy or gynecological,928,3.4,11.9
+headache,Headache,895,3.3,6.3
+skin,Skin,783,2.9,6.8
+dizziness_syncope,Dizziness or syncope,714,2.6,16.2
+cardiovascular_other,Other cardiovascular,676,2.5,19.5
+other,Other,629,2.3,17.5
+urinary_genital,Urinary or genital,614,2.3,9.6
+neurological_other,Other neurological,564,2.1,25.9
+weakness,Weakness or fatigue,506,1.9,35.8
+gi_other,Other gastrointestinal,475,1.8,21.9
+fever,Fever,276,1,25
+altered_mental_status,Altered consciousness,143,0.5,39.2

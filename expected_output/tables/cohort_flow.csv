@@ -1,0 +1,7 @@
+step,n,train,valid,test
+All ED visit records,75948,36176,20291,19481
+Age 18 years or older,58761,28035,15827,14899
+Disposition recorded,58177,27787,15669,14721
+Not dead on arrival,58165,27780,15667,14718
+"Did not leave before being seen, before the visit was complete, or against medical advice",56455,26993,15217,14245
+Did not die in the ED,56361,26945,15198,14218

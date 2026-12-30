@@ -1,0 +1,29 @@
+patient,feature,label,value,shap
+A,age,Age (years),81,1.01928675174713
+A,acuity,Triage level (1-5),2,0.644207894802094
+A,ambulance,Arrival by ambulance,1,0.603778123855591
+A,temperature_c,Temperature (°C),37.9,0.427587628364563
+A,resprate,Respiratory rate (/min),24,0.387721538543701
+A,cc_group,Reason for visit,dyspnea,0.310778068727814
+A,dbp,Diastolic BP (mmHg),58,0.296332985162735
+A,pain,Pain score (0-10),2,-0.278455555438995
+A,sbp,Systolic BP (mmHg),104,0.221134006977081
+A,heartrate,Heart rate (/min),100,0.180015936493874
+A,o2sat,Oxygen saturation (%),93,0.0988836660981178
+A,male,Male sex,0,-0.0799649581313133
+A,arrival_hour,Hour of arrival,4,0.0649574175477028
+A,weekend,Weekend arrival,0,0.00227862689644098
+B,acuity,Triage level (1-5),2,0.811813533306122
+B,age,Age (years),32,-0.666757643222809
+B,ambulance,Arrival by ambulance,1,0.618241667747498
+B,heartrate,Heart rate (/min),124,0.528283953666687
+B,resprate,Respiratory rate (/min),22,0.413017213344574
+B,o2sat,Oxygen saturation (%),98,-0.155045554041863
+B,temperature_c,Temperature (°C),36.8,-0.10212579369545
+B,pain,Pain score (0-10),7,-0.0879374071955681
+B,cc_group,Reason for visit,chest_pain,0.0753374381238245
+B,arrival_hour,Hour of arrival,14,0.0619460195302963
+B,sbp,Systolic BP (mmHg),148,-0.0601491145789623
+B,male,Male sex,1,0.0426824353635311
+B,dbp,Diastolic BP (mmHg),88,-0.0315348990261555
+B,weekend,Weekend arrival,0,0.00718596810474992

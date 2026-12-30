@@ -1,0 +1,1321 @@
+refit,patient,feature,value,kind
+1,A,age,1.02366125583649,SHAP value
+1,A,acuity,0.653320848941803,SHAP value
+1,A,temperature_c,0.270963311195374,SHAP value
+1,A,heartrate,0.147735342383385,SHAP value
+1,A,resprate,0.496047765016556,SHAP value
+1,A,o2sat,0.213979408144951,SHAP value
+1,A,sbp,0.0814955607056618,SHAP value
+1,A,dbp,0.379414707422256,SHAP value
+1,A,pain,-0.368313312530518,SHAP value
+1,A,arrival_hour,-0.153428927063942,SHAP value
+1,A,male,-0.0998579412698746,SHAP value
+1,A,ambulance,0.521170675754547,SHAP value
+1,A,weekend,0.0106173940002918,SHAP value
+1,A,cc_group,0.38108302699402,SHAP value
+1,B,age,-0.636411190032959,SHAP value
+1,B,acuity,0.930959224700928,SHAP value
+1,B,temperature_c,-0.213560953736305,SHAP value
+1,B,heartrate,0.658639967441559,SHAP value
+1,B,resprate,0.435424029827118,SHAP value
+1,B,o2sat,-0.114017568528652,SHAP value
+1,B,sbp,-0.0698376223444939,SHAP value
+1,B,dbp,-0.135823711752892,SHAP value
+1,B,pain,-0.10743448138237,SHAP value
+1,B,arrival_hour,0.113509975373745,SHAP value
+1,B,male,0.0210759546607733,SHAP value
+1,B,ambulance,0.670099258422852,SHAP value
+1,B,weekend,0.0206618960946798,SHAP value
+1,B,cc_group,0.114018213236704,SHAP value
+1,A,,0.854909002780914,predicted probability
+1,B,,0.475780844688416,predicted probability
+1,,age,0.512121681260283,"mean |SHAP|, explained visits"
+1,,acuity,0.388874868731504,"mean |SHAP|, explained visits"
+1,,temperature_c,0.0922768119012198,"mean |SHAP|, explained visits"
+1,,heartrate,0.204972447156521,"mean |SHAP|, explained visits"
+1,,resprate,0.134668743376306,"mean |SHAP|, explained visits"
+1,,o2sat,0.112186164716509,"mean |SHAP|, explained visits"
+1,,sbp,0.0732637592888052,"mean |SHAP|, explained visits"
+1,,dbp,0.0707730735530555,"mean |SHAP|, explained visits"
+1,,pain,0.114624845186386,"mean |SHAP|, explained visits"
+1,,arrival_hour,0.090116136366375,"mean |SHAP|, explained visits"
+1,,male,0.0770339880124833,"mean |SHAP|, explained visits"
+1,,ambulance,0.358914793678955,"mean |SHAP|, explained visits"
+1,,weekend,0.0166152781418479,"mean |SHAP|, explained visits"
+1,,cc_group,0.436560445999819,"mean |SHAP|, explained visits"
+2,A,age,0.803651392459869,SHAP value
+2,A,acuity,0.70863801240921,SHAP value
+2,A,temperature_c,0.309751361608505,SHAP value
+2,A,heartrate,0.319300919771194,SHAP value
+2,A,resprate,0.674696087837219,SHAP value
+2,A,o2sat,0.299030154943466,SHAP value
+2,A,sbp,0.275172144174576,SHAP value
+2,A,dbp,0.0878400430083275,SHAP value
+2,A,pain,-0.349268734455109,SHAP value
+2,A,arrival_hour,-0.106544122099876,SHAP value
+2,A,male,-0.0646939277648926,SHAP value
+2,A,ambulance,0.568632245063782,SHAP value
+2,A,weekend,0.003770403098315,SHAP value
+2,A,cc_group,0.412142925779335,SHAP value
+2,B,age,-0.596929848194122,SHAP value
+2,B,acuity,0.726477324962616,SHAP value
+2,B,temperature_c,-0.0448416545987129,SHAP value
+2,B,heartrate,0.608442068099976,SHAP value
+2,B,resprate,0.636307716369629,SHAP value
+2,B,o2sat,-0.0410772450268269,SHAP value
+2,B,sbp,-0.0650135204195976,SHAP value
+2,B,dbp,-0.0818215310573578,SHAP value
+2,B,pain,0.0594153851270676,SHAP value
+2,B,arrival_hour,0.0789694860577583,SHAP value
+2,B,male,0.058052122592926,SHAP value
+2,B,ambulance,0.935956239700317,SHAP value
+2,B,weekend,0.00635376200079918,SHAP value
+2,B,cc_group,0.144846973184031,SHAP value
+2,A,,0.899100661277771,predicted probability
+2,B,,0.661567568778992,predicted probability
+2,,age,0.52180430167098,"mean |SHAP|, explained visits"
+2,,acuity,0.31425800051522,"mean |SHAP|, explained visits"
+2,,temperature_c,0.064607668203347,"mean |SHAP|, explained visits"
+2,,heartrate,0.163497839016787,"mean |SHAP|, explained visits"
+2,,resprate,0.170382302221775,"mean |SHAP|, explained visits"
+2,,o2sat,0.0753762372630563,"mean |SHAP|, explained visits"
+2,,sbp,0.0620038265670161,"mean |SHAP|, explained visits"
+2,,dbp,0.0615257535297551,"mean |SHAP|, explained visits"
+2,,pain,0.13452304524202,"mean |SHAP|, explained visits"
+2,,arrival_hour,0.0648161606569607,"mean |SHAP|, explained visits"
+2,,male,0.0656119996611765,"mean |SHAP|, explained visits"
+2,,ambulance,0.401974746391446,"mean |SHAP|, explained visits"
+2,,weekend,0.00627748299658952,"mean |SHAP|, explained visits"
+2,,cc_group,0.492197469896005,"mean |SHAP|, explained visits"
+3,A,age,0.907999753952026,SHAP value
+3,A,acuity,0.633818864822388,SHAP value
+3,A,temperature_c,0.516285717487335,SHAP value
+3,A,heartrate,0.158113196492195,SHAP value
+3,A,resprate,0.509681940078735,SHAP value
+3,A,o2sat,0.266313582658768,SHAP value
+3,A,sbp,0.152946725487709,SHAP value
+3,A,dbp,0.234973654150963,SHAP value
+3,A,pain,-0.16595333814621,SHAP value
+3,A,arrival_hour,-0.0186121240258217,SHAP value
+3,A,male,-0.0911106616258621,SHAP value
+3,A,ambulance,0.622992932796478,SHAP value
+3,A,weekend,0.0110022528097034,SHAP value
+3,A,cc_group,0.371287098445464,SHAP value
+3,B,age,-0.675157248973846,SHAP value
+3,B,acuity,0.748021602630615,SHAP value
+3,B,temperature_c,-0.168485060334206,SHAP value
+3,B,heartrate,0.333083480596542,SHAP value
+3,B,resprate,0.440096408128738,SHAP value
+3,B,o2sat,-0.0947705581784248,SHAP value
+3,B,sbp,-0.217735514044762,SHAP value
+3,B,dbp,-0.113713301718235,SHAP value
+3,B,pain,-0.0840859487652779,SHAP value
+3,B,arrival_hour,0.0532369129359722,SHAP value
+3,B,male,0.100748687982559,SHAP value
+3,B,ambulance,0.595444560050964,SHAP value
+3,B,weekend,0.012626999989152,SHAP value
+3,B,cc_group,0.170195460261311,SHAP value
+3,A,,0.91410231590271,predicted probability
+3,B,,0.34401598572731,predicted probability
+3,,age,0.5262773034851,"mean |SHAP|, explained visits"
+3,,acuity,0.337037480326277,"mean |SHAP|, explained visits"
+3,,temperature_c,0.0852995599208562,"mean |SHAP|, explained visits"
+3,,heartrate,0.156265096346471,"mean |SHAP|, explained visits"
+3,,resprate,0.158237488004574,"mean |SHAP|, explained visits"
+3,,o2sat,0.0918316340537153,"mean |SHAP|, explained visits"
+3,,sbp,0.0731918105891199,"mean |SHAP|, explained visits"
+3,,dbp,0.0609078330977059,"mean |SHAP|, explained visits"
+3,,pain,0.0727120777086835,"mean |SHAP|, explained visits"
+3,,arrival_hour,0.0575972980586831,"mean |SHAP|, explained visits"
+3,,male,0.096241711415727,"mean |SHAP|, explained visits"
+3,,ambulance,0.31377327951117,"mean |SHAP|, explained visits"
+3,,weekend,0.012082570007128,"mean |SHAP|, explained visits"
+3,,cc_group,0.463675772281049,"mean |SHAP|, explained visits"
+4,A,age,1.11362648010254,SHAP value
+4,A,acuity,0.646225690841675,SHAP value
+4,A,temperature_c,0.498451381921768,SHAP value
+4,A,heartrate,0.109333537518978,SHAP value
+4,A,resprate,0.425594836473465,SHAP value
+4,A,o2sat,0.259118646383286,SHAP value
+4,A,sbp,0.0410131551325321,SHAP value
+4,A,dbp,0.47650545835495,SHAP value
+4,A,pain,-0.222218036651611,SHAP value
+4,A,arrival_hour,-0.0768712982535362,SHAP value
+4,A,male,-0.0904376581311226,SHAP value
+4,A,ambulance,0.563791692256928,SHAP value
+4,A,weekend,0.00198992993682623,SHAP value
+4,A,cc_group,0.318260585758253,SHAP value
+4,B,age,-0.794016718864441,SHAP value
+4,B,acuity,0.707154631614685,SHAP value
+4,B,temperature_c,-0.156161591410637,SHAP value
+4,B,heartrate,0.594306945800781,SHAP value
+4,B,resprate,0.332326412200928,SHAP value
+4,B,o2sat,-0.124531127512455,SHAP value
+4,B,sbp,-0.0360934212803841,SHAP value
+4,B,dbp,-0.151549622416496,SHAP value
+4,B,pain,-0.101913005113602,SHAP value
+4,B,arrival_hour,0.150059536099434,SHAP value
+4,B,male,0.0643888637423515,SHAP value
+4,B,ambulance,0.687528073787689,SHAP value
+4,B,weekend,0.00462889624759555,SHAP value
+4,B,cc_group,0.0958352657034993,SHAP value
+4,A,,0.901686608791351,predicted probability
+4,B,,0.359781205654144,predicted probability
+4,,age,0.559437445394873,"mean |SHAP|, explained visits"
+4,,acuity,0.357139548754496,"mean |SHAP|, explained visits"
+4,,temperature_c,0.0747279903258128,"mean |SHAP|, explained visits"
+4,,heartrate,0.178150947495363,"mean |SHAP|, explained visits"
+4,,resprate,0.100843994597885,"mean |SHAP|, explained visits"
+4,,o2sat,0.0871817299318179,"mean |SHAP|, explained visits"
+4,,sbp,0.0581022491227006,"mean |SHAP|, explained visits"
+4,,dbp,0.117183380652424,"mean |SHAP|, explained visits"
+4,,pain,0.0960941743638971,"mean |SHAP|, explained visits"
+4,,arrival_hour,0.0770245380873093,"mean |SHAP|, explained visits"
+4,,male,0.0773218920153111,"mean |SHAP|, explained visits"
+4,,ambulance,0.342658390279392,"mean |SHAP|, explained visits"
+4,,weekend,0.00691065863338915,"mean |SHAP|, explained visits"
+4,,cc_group,0.459597082157353,"mean |SHAP|, explained visits"
+5,A,age,1.18605673313141,SHAP value
+5,A,acuity,0.734035849571228,SHAP value
+5,A,temperature_c,0.546518206596375,SHAP value
+5,A,heartrate,0.085748627781868,SHAP value
+5,A,resprate,0.296777635812759,SHAP value
+5,A,o2sat,0.276573866605759,SHAP value
+5,A,sbp,0.329297542572022,SHAP value
+5,A,dbp,0.123227700591087,SHAP value
+5,A,pain,-0.28825169801712,SHAP value
+5,A,arrival_hour,0.0877162665128708,SHAP value
+5,A,male,-0.0614113137125969,SHAP value
+5,A,ambulance,0.573550939559937,SHAP value
+5,A,weekend,0.0121679725125432,SHAP value
+5,A,cc_group,0.465638883004431,SHAP value
+5,B,age,-0.5922691822052,SHAP value
+5,B,acuity,0.717896938323975,SHAP value
+5,B,temperature_c,-0.0878942385315895,SHAP value
+5,B,heartrate,0.6860671043396,SHAP value
+5,B,resprate,0.318143963813782,SHAP value
+5,B,o2sat,-0.0931886211037636,SHAP value
+5,B,sbp,-0.0706996917724609,SHAP value
+5,B,dbp,0.0255511477589607,SHAP value
+5,B,pain,-0.0500974394381046,SHAP value
+5,B,arrival_hour,0.0148588269948959,SHAP value
+5,B,male,0.0297959074378014,SHAP value
+5,B,ambulance,0.723150730133057,SHAP value
+5,B,weekend,0.0040516690351069,SHAP value
+5,B,cc_group,0.00333370227599517,SHAP value
+5,A,,0.934130132198334,predicted probability
+5,B,,0.478260397911072,predicted probability
+5,,age,0.508546438402836,"mean |SHAP|, explained visits"
+5,,acuity,0.431046718738344,"mean |SHAP|, explained visits"
+5,,temperature_c,0.0738771929441911,"mean |SHAP|, explained visits"
+5,,heartrate,0.170919920754874,"mean |SHAP|, explained visits"
+5,,resprate,0.163820935352169,"mean |SHAP|, explained visits"
+5,,o2sat,0.0933809713448182,"mean |SHAP|, explained visits"
+5,,sbp,0.0638411240230688,"mean |SHAP|, explained visits"
+5,,dbp,0.0547708871081837,"mean |SHAP|, explained visits"
+5,,pain,0.0927699249158842,"mean |SHAP|, explained visits"
+5,,arrival_hour,0.0402483554029428,"mean |SHAP|, explained visits"
+5,,male,0.0498766815976221,"mean |SHAP|, explained visits"
+5,,ambulance,0.362105800839224,"mean |SHAP|, explained visits"
+5,,weekend,0.00749175939130165,"mean |SHAP|, explained visits"
+5,,cc_group,0.496413409845283,"mean |SHAP|, explained visits"
+6,A,age,0.88703066110611,SHAP value
+6,A,acuity,0.507620394229889,SHAP value
+6,A,temperature_c,0.593992650508881,SHAP value
+6,A,heartrate,0.131717845797539,SHAP value
+6,A,resprate,0.549650192260742,SHAP value
+6,A,o2sat,0.192158922553062,SHAP value
+6,A,sbp,0.13397841155529,SHAP value
+6,A,dbp,0.367412596940994,SHAP value
+6,A,pain,-0.318310230970383,SHAP value
+6,A,arrival_hour,0.0279643200337887,SHAP value
+6,A,male,-0.129371166229248,SHAP value
+6,A,ambulance,0.625097095966339,SHAP value
+6,A,weekend,-0.00640614749863744,SHAP value
+6,A,cc_group,0.328273903607624,SHAP value
+6,B,age,-0.760754883289337,SHAP value
+6,B,acuity,0.664454817771912,SHAP value
+6,B,temperature_c,-0.298511058092117,SHAP value
+6,B,heartrate,0.611689567565918,SHAP value
+6,B,resprate,0.430103808641434,SHAP value
+6,B,o2sat,-0.166747137904167,SHAP value
+6,B,sbp,-0.0987255945801735,SHAP value
+6,B,dbp,-0.0861610621213913,SHAP value
+6,B,pain,-0.115166753530502,SHAP value
+6,B,arrival_hour,0.0827007591724396,SHAP value
+6,B,male,0.0794930979609489,SHAP value
+6,B,ambulance,0.680282354354858,SHAP value
+6,B,weekend,0.00598151283338666,SHAP value
+6,B,cc_group,0.0654436775948852,SHAP value
+6,A,,0.902776479721069,predicted probability
+6,B,,0.361637651920319,predicted probability
+6,,age,0.490453078694053,"mean |SHAP|, explained visits"
+6,,acuity,0.398166369418284,"mean |SHAP|, explained visits"
+6,,temperature_c,0.135742185114789,"mean |SHAP|, explained visits"
+6,,heartrate,0.157098583902114,"mean |SHAP|, explained visits"
+6,,resprate,0.0990609305235338,"mean |SHAP|, explained visits"
+6,,o2sat,0.117328612939561,"mean |SHAP|, explained visits"
+6,,sbp,0.0713243155183973,"mean |SHAP|, explained visits"
+6,,dbp,0.0828437570112264,"mean |SHAP|, explained visits"
+6,,pain,0.118493101136423,"mean |SHAP|, explained visits"
+6,,arrival_hour,0.0767807705513169,"mean |SHAP|, explained visits"
+6,,male,0.0771213116266502,"mean |SHAP|, explained visits"
+6,,ambulance,0.364186380071518,"mean |SHAP|, explained visits"
+6,,weekend,0.00369796668340165,"mean |SHAP|, explained visits"
+6,,cc_group,0.424745509342251,"mean |SHAP|, explained visits"
+7,A,age,1.05866241455078,SHAP value
+7,A,acuity,0.493929356336594,SHAP value
+7,A,temperature_c,0.627720057964325,SHAP value
+7,A,heartrate,0.072872556746006,SHAP value
+7,A,resprate,0.313985884189606,SHAP value
+7,A,o2sat,0.0845130160450935,SHAP value
+7,A,sbp,0.199255555868149,SHAP value
+7,A,dbp,0.255943983793259,SHAP value
+7,A,pain,-0.261416137218475,SHAP value
+7,A,arrival_hour,-0.0254307612776756,SHAP value
+7,A,male,-0.0621103942394257,SHAP value
+7,A,ambulance,0.663222372531891,SHAP value
+7,A,weekend,0.00784928817301989,SHAP value
+7,A,cc_group,0.355969040741911,SHAP value
+7,B,age,-0.75217068195343,SHAP value
+7,B,acuity,0.681294023990631,SHAP value
+7,B,temperature_c,-0.0937234535813332,SHAP value
+7,B,heartrate,0.517413258552551,SHAP value
+7,B,resprate,0.460718154907227,SHAP value
+7,B,o2sat,-0.12030702829361,SHAP value
+7,B,sbp,-0.0101697603240609,SHAP value
+7,B,dbp,-0.0413832850754261,SHAP value
+7,B,pain,-0.0453675799071789,SHAP value
+7,B,arrival_hour,0.0870301425457001,SHAP value
+7,B,male,0.0920336693525314,SHAP value
+7,B,ambulance,0.722086787223816,SHAP value
+7,B,weekend,0.011613879352808,SHAP value
+7,B,cc_group,0.151411561382702,SHAP value
+7,A,,0.881292223930359,predicted probability
+7,B,,0.470094978809357,predicted probability
+7,,age,0.572670341208759,"mean |SHAP|, explained visits"
+7,,acuity,0.37402813345817,"mean |SHAP|, explained visits"
+7,,temperature_c,0.10008261109143,"mean |SHAP|, explained visits"
+7,,heartrate,0.151617563896335,"mean |SHAP|, explained visits"
+7,,resprate,0.149844943447901,"mean |SHAP|, explained visits"
+7,,o2sat,0.0895487205277249,"mean |SHAP|, explained visits"
+7,,sbp,0.0702788817079388,"mean |SHAP|, explained visits"
+7,,dbp,0.0603366224465218,"mean |SHAP|, explained visits"
+7,,pain,0.040940688696503,"mean |SHAP|, explained visits"
+7,,arrival_hour,0.0725485392839117,"mean |SHAP|, explained visits"
+7,,male,0.100201154977216,"mean |SHAP|, explained visits"
+7,,ambulance,0.333453002763643,"mean |SHAP|, explained visits"
+7,,weekend,0.0283343181289197,"mean |SHAP|, explained visits"
+7,,cc_group,0.494271313177691,"mean |SHAP|, explained visits"
+8,A,age,0.904270052909851,SHAP value
+8,A,acuity,0.573288798332214,SHAP value
+8,A,temperature_c,0.353609472513199,SHAP value
+8,A,heartrate,0.142524480819702,SHAP value
+8,A,resprate,0.300701558589935,SHAP value
+8,A,o2sat,0.112361490726471,SHAP value
+8,A,sbp,0.0821201875805855,SHAP value
+8,A,dbp,0.25886869430542,SHAP value
+8,A,pain,-0.361225068569183,SHAP value
+8,A,arrival_hour,0.0223804954439402,SHAP value
+8,A,male,-0.0738117843866348,SHAP value
+8,A,ambulance,0.587603986263275,SHAP value
+8,A,weekend,0.00398931140080094,SHAP value
+8,A,cc_group,0.343655585078523,SHAP value
+8,B,age,-0.486706107854843,SHAP value
+8,B,acuity,0.716837823390961,SHAP value
+8,B,temperature_c,-0.0907630249857903,SHAP value
+8,B,heartrate,0.845987260341644,SHAP value
+8,B,resprate,0.292856097221375,SHAP value
+8,B,o2sat,-0.137900426983833,SHAP value
+8,B,sbp,-0.0301063284277916,SHAP value
+8,B,dbp,-0.0410363636910915,SHAP value
+8,B,pain,0.0242090597748756,SHAP value
+8,B,arrival_hour,0.0477749854326248,SHAP value
+8,B,male,0.0479182898998261,SHAP value
+8,B,ambulance,0.765401065349579,SHAP value
+8,B,weekend,0.00153236952610314,SHAP value
+8,B,cc_group,0.0910296919755638,SHAP value
+8,A,,0.804973065853119,predicted probability
+8,B,,0.553387820720673,predicted probability
+8,,age,0.50589846634053,"mean |SHAP|, explained visits"
+8,,acuity,0.414530648926805,"mean |SHAP|, explained visits"
+8,,temperature_c,0.0735220738972562,"mean |SHAP|, explained visits"
+8,,heartrate,0.175211169279461,"mean |SHAP|, explained visits"
+8,,resprate,0.123459989099223,"mean |SHAP|, explained visits"
+8,,o2sat,0.110489858620757,"mean |SHAP|, explained visits"
+8,,sbp,0.0798105061520079,"mean |SHAP|, explained visits"
+8,,dbp,0.0842045963446053,"mean |SHAP|, explained visits"
+8,,pain,0.0961750562953089,"mean |SHAP|, explained visits"
+8,,arrival_hour,0.0479468792397395,"mean |SHAP|, explained visits"
+8,,male,0.0558525772329675,"mean |SHAP|, explained visits"
+8,,ambulance,0.356081852798463,"mean |SHAP|, explained visits"
+8,,weekend,0.00590191817689649,"mean |SHAP|, explained visits"
+8,,cc_group,0.454644269734637,"mean |SHAP|, explained visits"
+9,A,age,0.905581772327423,SHAP value
+9,A,acuity,0.565761864185333,SHAP value
+9,A,temperature_c,0.5659339427948,SHAP value
+9,A,heartrate,0.182307362556458,SHAP value
+9,A,resprate,0.381110906600952,SHAP value
+9,A,o2sat,0.226689726114273,SHAP value
+9,A,sbp,0.136940330266953,SHAP value
+9,A,dbp,0.427015423774719,SHAP value
+9,A,pain,-0.233982264995575,SHAP value
+9,A,arrival_hour,0.0919373854994774,SHAP value
+9,A,male,-0.0588806942105293,SHAP value
+9,A,ambulance,0.547515273094177,SHAP value
+9,A,weekend,0.00281248288229108,SHAP value
+9,A,cc_group,0.27449470909778,SHAP value
+9,B,age,-0.689324617385864,SHAP value
+9,B,acuity,0.763335645198822,SHAP value
+9,B,temperature_c,-0.107332319021225,SHAP value
+9,B,heartrate,0.602070391178131,SHAP value
+9,B,resprate,0.382479310035706,SHAP value
+9,B,o2sat,-0.121243767440319,SHAP value
+9,B,sbp,-0.117226667702198,SHAP value
+9,B,dbp,-0.0734681338071823,SHAP value
+9,B,pain,-0.102649040520191,SHAP value
+9,B,arrival_hour,0.0493214577436447,SHAP value
+9,B,male,0.100395701825619,SHAP value
+9,B,ambulance,0.727773368358612,SHAP value
+9,B,weekend,0.0117929289117455,SHAP value
+9,B,cc_group,0.100724026327953,SHAP value
+9,A,,0.89919114112854,predicted probability
+9,B,,0.425478994846344,predicted probability
+9,,age,0.47741571935474,"mean |SHAP|, explained visits"
+9,,acuity,0.35607917799643,"mean |SHAP|, explained visits"
+9,,temperature_c,0.0896466153191994,"mean |SHAP|, explained visits"
+9,,heartrate,0.163345479067553,"mean |SHAP|, explained visits"
+9,,resprate,0.159718667129718,"mean |SHAP|, explained visits"
+9,,o2sat,0.0933233564989168,"mean |SHAP|, explained visits"
+9,,sbp,0.0701857575985253,"mean |SHAP|, explained visits"
+9,,dbp,0.0853224910091758,"mean |SHAP|, explained visits"
+9,,pain,0.100404150176927,"mean |SHAP|, explained visits"
+9,,arrival_hour,0.0612974883365136,"mean |SHAP|, explained visits"
+9,,male,0.0742071728902031,"mean |SHAP|, explained visits"
+9,,ambulance,0.348049533182927,"mean |SHAP|, explained visits"
+9,,weekend,0.013950003581476,"mean |SHAP|, explained visits"
+9,,cc_group,0.466832850013675,"mean |SHAP|, explained visits"
+10,A,age,1.21483016014099,SHAP value
+10,A,acuity,0.578265488147736,SHAP value
+10,A,temperature_c,0.535490930080414,SHAP value
+10,A,heartrate,0.151141554117203,SHAP value
+10,A,resprate,0.423011094331741,SHAP value
+10,A,o2sat,0.136031240224838,SHAP value
+10,A,sbp,0.100474275648594,SHAP value
+10,A,dbp,0.379381835460663,SHAP value
+10,A,pain,-0.302373856306076,SHAP value
+10,A,arrival_hour,0.05483827739954,SHAP value
+10,A,male,-0.0936038792133331,SHAP value
+10,A,ambulance,0.722318053245544,SHAP value
+10,A,weekend,0.00684128236025572,SHAP value
+10,A,cc_group,0.480848745035473,SHAP value
+10,B,age,-0.514631986618042,SHAP value
+10,B,acuity,0.749530494213104,SHAP value
+10,B,temperature_c,-0.119201555848122,SHAP value
+10,B,heartrate,0.71066951751709,SHAP value
+10,B,resprate,0.405589699745178,SHAP value
+10,B,o2sat,-0.19938762485981,SHAP value
+10,B,sbp,-0.0158310793340206,SHAP value
+10,B,dbp,-0.0300337858498096,SHAP value
+10,B,pain,-0.082628071308136,SHAP value
+10,B,arrival_hour,0.147964656352997,SHAP value
+10,B,male,0.110296584665775,SHAP value
+10,B,ambulance,0.883277833461762,SHAP value
+10,B,weekend,0.0130445482209325,SHAP value
+10,B,cc_group,0.0916102873161435,SHAP value
+10,A,,0.932985723018646,predicted probability
+10,B,,0.597788155078888,predicted probability
+10,,age,0.509145833303532,"mean |SHAP|, explained visits"
+10,,acuity,0.361437275994902,"mean |SHAP|, explained visits"
+10,,temperature_c,0.0965663540512147,"mean |SHAP|, explained visits"
+10,,heartrate,0.188464229004334,"mean |SHAP|, explained visits"
+10,,resprate,0.116289919172918,"mean |SHAP|, explained visits"
+10,,o2sat,0.090230216195208,"mean |SHAP|, explained visits"
+10,,sbp,0.0745870095880753,"mean |SHAP|, explained visits"
+10,,dbp,0.0569463070067287,"mean |SHAP|, explained visits"
+10,,pain,0.0974068407413147,"mean |SHAP|, explained visits"
+10,,arrival_hour,0.074117142008674,"mean |SHAP|, explained visits"
+10,,male,0.132556365929273,"mean |SHAP|, explained visits"
+10,,ambulance,0.350654267593959,"mean |SHAP|, explained visits"
+10,,weekend,0.0187366010624365,"mean |SHAP|, explained visits"
+10,,cc_group,0.445531202692743,"mean |SHAP|, explained visits"
+11,A,age,0.925434708595276,SHAP value
+11,A,acuity,0.595394551753998,SHAP value
+11,A,temperature_c,0.319724649190903,SHAP value
+11,A,heartrate,0.178427338600159,SHAP value
+11,A,resprate,0.435425460338593,SHAP value
+11,A,o2sat,0.131344214081764,SHAP value
+11,A,sbp,0.328979432582855,SHAP value
+11,A,dbp,0.178967893123627,SHAP value
+11,A,pain,-0.259409785270691,SHAP value
+11,A,arrival_hour,0.0720171481370926,SHAP value
+11,A,male,-0.066665843129158,SHAP value
+11,A,ambulance,0.717519640922546,SHAP value
+11,A,weekend,-0.0069091753102839,SHAP value
+11,A,cc_group,0.392945954255993,SHAP value
+11,B,age,-0.685577034950256,SHAP value
+11,B,acuity,0.817173600196838,SHAP value
+11,B,temperature_c,-0.0826583206653595,SHAP value
+11,B,heartrate,0.496496200561523,SHAP value
+11,B,resprate,0.505299925804138,SHAP value
+11,B,o2sat,-0.12395316362381,SHAP value
+11,B,sbp,-0.0542230606079102,SHAP value
+11,B,dbp,0.00654646009206772,SHAP value
+11,B,pain,0.045233566313982,SHAP value
+11,B,arrival_hour,0.0773875117301941,SHAP value
+11,B,male,0.00486705452203751,SHAP value
+11,B,ambulance,0.792247474193573,SHAP value
+11,B,weekend,-0.000390942819649354,SHAP value
+11,B,cc_group,0.0854375028866343,SHAP value
+11,A,,0.892567932605743,predicted probability
+11,B,,0.514479517936707,predicted probability
+11,,age,0.533897834026699,"mean |SHAP|, explained visits"
+11,,acuity,0.348728743088749,"mean |SHAP|, explained visits"
+11,,temperature_c,0.0827800182271729,"mean |SHAP|, explained visits"
+11,,heartrate,0.156761156389694,"mean |SHAP|, explained visits"
+11,,resprate,0.146396729668866,"mean |SHAP|, explained visits"
+11,,o2sat,0.0959628939328375,"mean |SHAP|, explained visits"
+11,,sbp,0.0776359294638729,"mean |SHAP|, explained visits"
+11,,dbp,0.0547941483343421,"mean |SHAP|, explained visits"
+11,,pain,0.0700129373785372,"mean |SHAP|, explained visits"
+11,,arrival_hour,0.0620802364064553,"mean |SHAP|, explained visits"
+11,,male,0.0686735428991111,"mean |SHAP|, explained visits"
+11,,ambulance,0.368322759593654,"mean |SHAP|, explained visits"
+11,,weekend,0.00553204764440585,"mean |SHAP|, explained visits"
+11,,cc_group,0.503951152684269,"mean |SHAP|, explained visits"
+12,A,age,0.906670391559601,SHAP value
+12,A,acuity,0.689438939094544,SHAP value
+12,A,temperature_c,0.548159062862396,SHAP value
+12,A,heartrate,0.204336136579514,SHAP value
+12,A,resprate,0.355642944574356,SHAP value
+12,A,o2sat,0.186155363917351,SHAP value
+12,A,sbp,0.299558579921722,SHAP value
+12,A,dbp,0.298820436000824,SHAP value
+12,A,pain,-0.164614260196686,SHAP value
+12,A,arrival_hour,0.142274424433708,SHAP value
+12,A,male,-0.0270198695361614,SHAP value
+12,A,ambulance,0.621836960315704,SHAP value
+12,A,weekend,-0.0197853799909353,SHAP value
+12,A,cc_group,0.436062264197972,SHAP value
+12,B,age,-0.725604593753815,SHAP value
+12,B,acuity,0.779347479343414,SHAP value
+12,B,temperature_c,-0.0928589329123497,SHAP value
+12,B,heartrate,0.430360972881317,SHAP value
+12,B,resprate,0.42415851354599,SHAP value
+12,B,o2sat,-0.056824155151844,SHAP value
+12,B,sbp,-0.0877864360809326,SHAP value
+12,B,dbp,-0.0637178644537926,SHAP value
+12,B,pain,-0.165168151259422,SHAP value
+12,B,arrival_hour,0.0601666271686554,SHAP value
+12,B,male,0.0426419712603092,SHAP value
+12,B,ambulance,0.615803599357605,SHAP value
+12,B,weekend,-0.000150826061144471,SHAP value
+12,B,cc_group,0.102495855011512,SHAP value
+12,A,,0.936941623687744,predicted probability
+12,B,,0.373762220144272,predicted probability
+12,,age,0.589990741150428,"mean |SHAP|, explained visits"
+12,,acuity,0.383135539593679,"mean |SHAP|, explained visits"
+12,,temperature_c,0.0818048801065846,"mean |SHAP|, explained visits"
+12,,heartrate,0.176357156441883,"mean |SHAP|, explained visits"
+12,,resprate,0.139542981949602,"mean |SHAP|, explained visits"
+12,,o2sat,0.0517658526908737,"mean |SHAP|, explained visits"
+12,,sbp,0.0745776411666892,"mean |SHAP|, explained visits"
+12,,dbp,0.101401747560342,"mean |SHAP|, explained visits"
+12,,pain,0.104506270574528,"mean |SHAP|, explained visits"
+12,,arrival_hour,0.0602478557957884,"mean |SHAP|, explained visits"
+12,,male,0.0648291101049293,"mean |SHAP|, explained visits"
+12,,ambulance,0.355186847224488,"mean |SHAP|, explained visits"
+12,,weekend,0.00654885535316745,"mean |SHAP|, explained visits"
+12,,cc_group,0.514811908063013,"mean |SHAP|, explained visits"
+13,A,age,0.987503707408905,SHAP value
+13,A,acuity,0.729243814945221,SHAP value
+13,A,temperature_c,0.394418269395828,SHAP value
+13,A,heartrate,0.251657128334045,SHAP value
+13,A,resprate,0.456520169973373,SHAP value
+13,A,o2sat,0.08013866096735,SHAP value
+13,A,sbp,0.219072714447975,SHAP value
+13,A,dbp,0.0950900539755821,SHAP value
+13,A,pain,-0.325542569160461,SHAP value
+13,A,arrival_hour,0.0842387527227402,SHAP value
+13,A,male,-0.0968247577548027,SHAP value
+13,A,ambulance,0.756205439567566,SHAP value
+13,A,weekend,-0.00702649168670178,SHAP value
+13,A,cc_group,0.326238352892688,SHAP value
+13,B,age,-0.589970231056213,SHAP value
+13,B,acuity,0.96100264787674,SHAP value
+13,B,temperature_c,-0.132845565676689,SHAP value
+13,B,heartrate,0.505834639072418,SHAP value
+13,B,resprate,0.342755913734436,SHAP value
+13,B,o2sat,-0.113431222736835,SHAP value
+13,B,sbp,-0.080200731754303,SHAP value
+13,B,dbp,-0.0373950898647308,SHAP value
+13,B,pain,-0.0569374486804009,SHAP value
+13,B,arrival_hour,0.0514909438788891,SHAP value
+13,B,male,0.0842648670077324,SHAP value
+13,B,ambulance,0.896697044372559,SHAP value
+13,B,weekend,0.00606155022978783,SHAP value
+13,B,cc_group,0.0307249543839134,SHAP value
+13,A,,0.895477473735809,predicted probability
+13,B,,0.516262471675873,predicted probability
+13,,age,0.533128756107097,"mean |SHAP|, explained visits"
+13,,acuity,0.37890146213253,"mean |SHAP|, explained visits"
+13,,temperature_c,0.0861353721082153,"mean |SHAP|, explained visits"
+13,,heartrate,0.152752658587151,"mean |SHAP|, explained visits"
+13,,resprate,0.152623097342654,"mean |SHAP|, explained visits"
+13,,o2sat,0.0758603669137221,"mean |SHAP|, explained visits"
+13,,sbp,0.0512811678748801,"mean |SHAP|, explained visits"
+13,,dbp,0.0762068300784779,"mean |SHAP|, explained visits"
+13,,pain,0.114919222718461,"mean |SHAP|, explained visits"
+13,,arrival_hour,0.0644416608792871,"mean |SHAP|, explained visits"
+13,,male,0.084130365422935,"mean |SHAP|, explained visits"
+13,,ambulance,0.360231161918597,"mean |SHAP|, explained visits"
+13,,weekend,0.007749405553374,"mean |SHAP|, explained visits"
+13,,cc_group,0.440934198610824,"mean |SHAP|, explained visits"
+14,A,age,0.85131162405014,SHAP value
+14,A,acuity,0.638945937156677,SHAP value
+14,A,temperature_c,0.384349554777145,SHAP value
+14,A,heartrate,0.203807547688484,SHAP value
+14,A,resprate,0.528806507587433,SHAP value
+14,A,o2sat,0.13924714922905,SHAP value
+14,A,sbp,0.354957044124603,SHAP value
+14,A,dbp,0.051800150424242,SHAP value
+14,A,pain,-0.233493536710739,SHAP value
+14,A,arrival_hour,0.102230906486511,SHAP value
+14,A,male,-0.080966018140316,SHAP value
+14,A,ambulance,0.649555861949921,SHAP value
+14,A,weekend,-0.00918110739439726,SHAP value
+14,A,cc_group,0.333090624597389,SHAP value
+14,B,age,-0.51513284444809,SHAP value
+14,B,acuity,0.797338247299194,SHAP value
+14,B,temperature_c,-0.10804595798254,SHAP value
+14,B,heartrate,0.474139720201492,SHAP value
+14,B,resprate,0.377178877592087,SHAP value
+14,B,o2sat,-0.129198521375656,SHAP value
+14,B,sbp,-0.143815651535988,SHAP value
+14,B,dbp,-0.0488002300262451,SHAP value
+14,B,pain,0.00482240738347173,SHAP value
+14,B,arrival_hour,0.0688970908522606,SHAP value
+14,B,male,0.0923672020435333,SHAP value
+14,B,ambulance,0.865356743335724,SHAP value
+14,B,weekend,-0.00274715945124626,SHAP value
+14,B,cc_group,0.084629777004011,SHAP value
+14,A,,0.889132916927338,predicted probability
+14,B,,0.496110409498215,predicted probability
+14,,age,0.473554659257812,"mean |SHAP|, explained visits"
+14,,acuity,0.385366177422255,"mean |SHAP|, explained visits"
+14,,temperature_c,0.081506262771069,"mean |SHAP|, explained visits"
+14,,heartrate,0.167081100167728,"mean |SHAP|, explained visits"
+14,,resprate,0.184739013675762,"mean |SHAP|, explained visits"
+14,,o2sat,0.0791935457719914,"mean |SHAP|, explained visits"
+14,,sbp,0.0921755619509986,"mean |SHAP|, explained visits"
+14,,dbp,0.0538928469320021,"mean |SHAP|, explained visits"
+14,,pain,0.07995202869357,"mean |SHAP|, explained visits"
+14,,arrival_hour,0.0699282336972027,"mean |SHAP|, explained visits"
+14,,male,0.0881863256325074,"mean |SHAP|, explained visits"
+14,,ambulance,0.345160681980349,"mean |SHAP|, explained visits"
+14,,weekend,0.0133128084816929,"mean |SHAP|, explained visits"
+14,,cc_group,0.463068266839509,"mean |SHAP|, explained visits"
+15,A,age,1.00763630867004,SHAP value
+15,A,acuity,0.650627017021179,SHAP value
+15,A,temperature_c,0.565979540348053,SHAP value
+15,A,heartrate,0.273981273174286,SHAP value
+15,A,resprate,0.370075225830078,SHAP value
+15,A,o2sat,0.261525750160217,SHAP value
+15,A,sbp,0.13646699488163,SHAP value
+15,A,dbp,0.0945753529667854,SHAP value
+15,A,pain,-0.224766314029694,SHAP value
+15,A,arrival_hour,0.00954085867851973,SHAP value
+15,A,male,-0.0927819237112999,SHAP value
+15,A,ambulance,0.430446743965149,SHAP value
+15,A,weekend,-0.00278782658278942,SHAP value
+15,A,cc_group,0.269037244142965,SHAP value
+15,B,age,-0.846534729003906,SHAP value
+15,B,acuity,0.807860851287842,SHAP value
+15,B,temperature_c,-0.0868928954005241,SHAP value
+15,B,heartrate,0.413622915744782,SHAP value
+15,B,resprate,0.243896290659905,SHAP value
+15,B,o2sat,-0.115044169127941,SHAP value
+15,B,sbp,-0.0453722923994064,SHAP value
+15,B,dbp,-0.0321319028735161,SHAP value
+15,B,pain,-0.153029531240463,SHAP value
+15,B,arrival_hour,0.0329942367970943,SHAP value
+15,B,male,0.0769626870751381,SHAP value
+15,B,ambulance,0.666569590568543,SHAP value
+15,B,weekend,-0.00425849808380008,SHAP value
+15,B,cc_group,0.0486781196086668,SHAP value
+15,A,,0.867852628231049,predicted probability
+15,B,,0.297311812639236,predicted probability
+15,,age,0.53724524266506,"mean |SHAP|, explained visits"
+15,,acuity,0.37290600203604,"mean |SHAP|, explained visits"
+15,,temperature_c,0.108042940234048,"mean |SHAP|, explained visits"
+15,,heartrate,0.157020593849938,"mean |SHAP|, explained visits"
+15,,resprate,0.128567456044792,"mean |SHAP|, explained visits"
+15,,o2sat,0.079672012113105,"mean |SHAP|, explained visits"
+15,,sbp,0.0647793324191119,"mean |SHAP|, explained visits"
+15,,dbp,0.0593457493977269,"mean |SHAP|, explained visits"
+15,,pain,0.105434476029701,"mean |SHAP|, explained visits"
+15,,arrival_hour,0.0667093010218198,"mean |SHAP|, explained visits"
+15,,male,0.0949013617959054,"mean |SHAP|, explained visits"
+15,,ambulance,0.340507552408614,"mean |SHAP|, explained visits"
+15,,weekend,0.00648305053035619,"mean |SHAP|, explained visits"
+15,,cc_group,0.457635083228988,"mean |SHAP|, explained visits"
+16,A,age,1.16318273544312,SHAP value
+16,A,acuity,0.651560962200165,SHAP value
+16,A,temperature_c,0.443943709135056,SHAP value
+16,A,heartrate,0.364017099142075,SHAP value
+16,A,resprate,0.476547986268997,SHAP value
+16,A,o2sat,0.0651480481028557,SHAP value
+16,A,sbp,0.388414680957794,SHAP value
+16,A,dbp,0.277482748031616,SHAP value
+16,A,pain,-0.248435825109482,SHAP value
+16,A,arrival_hour,0.0630744844675064,SHAP value
+16,A,male,-0.0108035271987319,SHAP value
+16,A,ambulance,0.627866566181183,SHAP value
+16,A,weekend,0.0220115892589092,SHAP value
+16,A,cc_group,0.320969287509797,SHAP value
+16,B,age,-0.635921955108643,SHAP value
+16,B,acuity,0.847180068492889,SHAP value
+16,B,temperature_c,-0.131484180688858,SHAP value
+16,B,heartrate,0.4202501475811,SHAP value
+16,B,resprate,0.484353333711624,SHAP value
+16,B,o2sat,-0.130887940526009,SHAP value
+16,B,sbp,-0.100543975830078,SHAP value
+16,B,dbp,-0.119888022542,SHAP value
+16,B,pain,-0.168651267886162,SHAP value
+16,B,arrival_hour,0.062031839042902,SHAP value
+16,B,male,0.0751609057188034,SHAP value
+16,B,ambulance,0.59271913766861,SHAP value
+16,B,weekend,0.0215289033949375,SHAP value
+16,B,cc_group,0.137730878021102,SHAP value
+16,A,,0.939381241798401,predicted probability
+16,B,,0.375009804964066,predicted probability
+16,,age,0.565346540518707,"mean |SHAP|, explained visits"
+16,,acuity,0.360817366850327,"mean |SHAP|, explained visits"
+16,,temperature_c,0.100657013838371,"mean |SHAP|, explained visits"
+16,,heartrate,0.20190126026014,"mean |SHAP|, explained visits"
+16,,resprate,0.185917816481165,"mean |SHAP|, explained visits"
+16,,o2sat,0.0847131741002193,"mean |SHAP|, explained visits"
+16,,sbp,0.105219008769593,"mean |SHAP|, explained visits"
+16,,dbp,0.0799128103284626,"mean |SHAP|, explained visits"
+16,,pain,0.11267518596932,"mean |SHAP|, explained visits"
+16,,arrival_hour,0.0617547916618307,"mean |SHAP|, explained visits"
+16,,male,0.0460382341336108,"mean |SHAP|, explained visits"
+16,,ambulance,0.331479152498598,"mean |SHAP|, explained visits"
+16,,weekend,0.0270904049380814,"mean |SHAP|, explained visits"
+16,,cc_group,0.472795029233416,"mean |SHAP|, explained visits"
+17,A,age,1.09803867340088,SHAP value
+17,A,acuity,0.606451690196991,SHAP value
+17,A,temperature_c,0.500289261341095,SHAP value
+17,A,heartrate,0.202385038137436,SHAP value
+17,A,resprate,0.394144535064697,SHAP value
+17,A,o2sat,0.28805610537529,SHAP value
+17,A,sbp,0.539855659008026,SHAP value
+17,A,dbp,0.42085275053978,SHAP value
+17,A,pain,-0.293733954429626,SHAP value
+17,A,arrival_hour,0.0770304054021835,SHAP value
+17,A,male,-0.0617762468755245,SHAP value
+17,A,ambulance,0.732153534889221,SHAP value
+17,A,weekend,-0.00084242841694504,SHAP value
+17,A,cc_group,0.586109108400706,SHAP value
+17,B,age,-0.734332621097565,SHAP value
+17,B,acuity,0.727625250816345,SHAP value
+17,B,temperature_c,-0.140080004930496,SHAP value
+17,B,heartrate,0.686171889305115,SHAP value
+17,B,resprate,0.447470486164093,SHAP value
+17,B,o2sat,-0.103490836918354,SHAP value
+17,B,sbp,-0.143488466739655,SHAP value
+17,B,dbp,-0.103694401681423,SHAP value
+17,B,pain,-0.117690913379192,SHAP value
+17,B,arrival_hour,0.0753426551818848,SHAP value
+17,B,male,0.0905438661575317,SHAP value
+17,B,ambulance,0.793018341064453,SHAP value
+17,B,weekend,0.00106181483715773,SHAP value
+17,B,cc_group,0.165461474229232,SHAP value
+17,A,,0.96567165851593,predicted probability
+17,B,,0.472965657711029,predicted probability
+17,,age,0.573269314478104,"mean |SHAP|, explained visits"
+17,,acuity,0.343050951526166,"mean |SHAP|, explained visits"
+17,,temperature_c,0.104455833408867,"mean |SHAP|, explained visits"
+17,,heartrate,0.185594539924045,"mean |SHAP|, explained visits"
+17,,resprate,0.101605922640235,"mean |SHAP|, explained visits"
+17,,o2sat,0.0959377707106058,"mean |SHAP|, explained visits"
+17,,sbp,0.0769335843851339,"mean |SHAP|, explained visits"
+17,,dbp,0.0841877215400857,"mean |SHAP|, explained visits"
+17,,pain,0.0901485371885115,"mean |SHAP|, explained visits"
+17,,arrival_hour,0.0735846511065026,"mean |SHAP|, explained visits"
+17,,male,0.0688288006057241,"mean |SHAP|, explained visits"
+17,,ambulance,0.352009313176876,"mean |SHAP|, explained visits"
+17,,weekend,0.00483977839024909,"mean |SHAP|, explained visits"
+17,,cc_group,0.501665059878278,"mean |SHAP|, explained visits"
+18,A,age,1.01883363723755,SHAP value
+18,A,acuity,0.560728073120117,SHAP value
+18,A,temperature_c,0.472427874803543,SHAP value
+18,A,heartrate,0.145924150943756,SHAP value
+18,A,resprate,0.407467722892761,SHAP value
+18,A,o2sat,0.20377105474472,SHAP value
+18,A,sbp,0.351334422826767,SHAP value
+18,A,dbp,0.116668961942196,SHAP value
+18,A,pain,-0.343213260173798,SHAP value
+18,A,arrival_hour,-0.0712390393018723,SHAP value
+18,A,male,-0.0184993576258421,SHAP value
+18,A,ambulance,0.54982852935791,SHAP value
+18,A,weekend,0.0120249595493078,SHAP value
+18,A,cc_group,0.459838530077832,SHAP value
+18,B,age,-0.664269745349884,SHAP value
+18,B,acuity,0.828506648540497,SHAP value
+18,B,temperature_c,-0.207094684243202,SHAP value
+18,B,heartrate,0.412291824817657,SHAP value
+18,B,resprate,0.382124483585358,SHAP value
+18,B,o2sat,-0.14774526655674,SHAP value
+18,B,sbp,-0.0447656735777855,SHAP value
+18,B,dbp,-0.128529950976372,SHAP value
+18,B,pain,-0.0195122677832842,SHAP value
+18,B,arrival_hour,0.106889463961124,SHAP value
+18,B,male,0.0387682244181633,SHAP value
+18,B,ambulance,0.76062148809433,SHAP value
+18,B,weekend,0.00654848059639335,SHAP value
+18,B,cc_group,0.116510563122574,SHAP value
+18,A,,0.885438203811646,predicted probability
+18,B,,0.405986100435257,predicted probability
+18,,age,0.577753619302261,"mean |SHAP|, explained visits"
+18,,acuity,0.303702177231738,"mean |SHAP|, explained visits"
+18,,temperature_c,0.10588042737151,"mean |SHAP|, explained visits"
+18,,heartrate,0.150685382554531,"mean |SHAP|, explained visits"
+18,,resprate,0.129901167325158,"mean |SHAP|, explained visits"
+18,,o2sat,0.0879544986329321,"mean |SHAP|, explained visits"
+18,,sbp,0.0860423868255155,"mean |SHAP|, explained visits"
+18,,dbp,0.0806325736020006,"mean |SHAP|, explained visits"
+18,,pain,0.0725166904505149,"mean |SHAP|, explained visits"
+18,,arrival_hour,0.0808456476614422,"mean |SHAP|, explained visits"
+18,,male,0.0684212005646909,"mean |SHAP|, explained visits"
+18,,ambulance,0.394546173808547,"mean |SHAP|, explained visits"
+18,,weekend,0.0100120928928388,"mean |SHAP|, explained visits"
+18,,cc_group,0.504068023361072,"mean |SHAP|, explained visits"
+19,A,age,1.00565755367279,SHAP value
+19,A,acuity,0.637171268463135,SHAP value
+19,A,temperature_c,0.518615067005158,SHAP value
+19,A,heartrate,0.192669972777367,SHAP value
+19,A,resprate,0.344679087400436,SHAP value
+19,A,o2sat,0.224256440997124,SHAP value
+19,A,sbp,0.239388689398766,SHAP value
+19,A,dbp,0.00253884447738528,SHAP value
+19,A,pain,-0.283587723970413,SHAP value
+19,A,arrival_hour,0.0880397781729698,SHAP value
+19,A,male,-0.0572897866368294,SHAP value
+19,A,ambulance,0.571585953235626,SHAP value
+19,A,weekend,0.00676462426781654,SHAP value
+19,A,cc_group,0.397760875028325,SHAP value
+19,B,age,-0.532504200935364,SHAP value
+19,B,acuity,0.925580739974976,SHAP value
+19,B,temperature_c,-0.141608446836472,SHAP value
+19,B,heartrate,0.620661914348602,SHAP value
+19,B,resprate,0.405957072973251,SHAP value
+19,B,o2sat,-0.140465274453163,SHAP value
+19,B,sbp,-0.126074478030205,SHAP value
+19,B,dbp,-0.0429983139038086,SHAP value
+19,B,pain,-0.0353357866406441,SHAP value
+19,B,arrival_hour,0.00852206628769636,SHAP value
+19,B,male,0.0896856784820557,SHAP value
+19,B,ambulance,0.698539435863495,SHAP value
+19,B,weekend,0.00612010946497321,SHAP value
+19,B,cc_group,0.0775760388060007,SHAP value
+19,A,,0.891323566436768,predicted probability
+19,B,,0.507433950901032,predicted probability
+19,,age,0.539912041999527,"mean |SHAP|, explained visits"
+19,,acuity,0.372633926518127,"mean |SHAP|, explained visits"
+19,,temperature_c,0.111107779764012,"mean |SHAP|, explained visits"
+19,,heartrate,0.185004870887925,"mean |SHAP|, explained visits"
+19,,resprate,0.139441737182766,"mean |SHAP|, explained visits"
+19,,o2sat,0.109422239743974,"mean |SHAP|, explained visits"
+19,,sbp,0.0775055928271318,"mean |SHAP|, explained visits"
+19,,dbp,0.0520510220746039,"mean |SHAP|, explained visits"
+19,,pain,0.099881343469079,"mean |SHAP|, explained visits"
+19,,arrival_hour,0.0623066395869172,"mean |SHAP|, explained visits"
+19,,male,0.0973238159468657,"mean |SHAP|, explained visits"
+19,,ambulance,0.341437663088791,"mean |SHAP|, explained visits"
+19,,weekend,0.0230201919275113,"mean |SHAP|, explained visits"
+19,,cc_group,0.473304245414692,"mean |SHAP|, explained visits"
+20,A,age,0.965268552303314,SHAP value
+20,A,acuity,0.626834750175476,SHAP value
+20,A,temperature_c,0.584994971752167,SHAP value
+20,A,heartrate,0.236372530460358,SHAP value
+20,A,resprate,0.365921080112457,SHAP value
+20,A,o2sat,0.0794340744614601,SHAP value
+20,A,sbp,0.291518270969391,SHAP value
+20,A,dbp,0.119089633226395,SHAP value
+20,A,pain,-0.236398532986641,SHAP value
+20,A,arrival_hour,0.0344969965517521,SHAP value
+20,A,male,-0.142279356718063,SHAP value
+20,A,ambulance,0.787655711174011,SHAP value
+20,A,weekend,0.00776502024382353,SHAP value
+20,A,cc_group,0.397982612776104,SHAP value
+20,B,age,-0.584640979766846,SHAP value
+20,B,acuity,0.836658895015717,SHAP value
+20,B,temperature_c,-0.148895844817162,SHAP value
+20,B,heartrate,0.576331317424774,SHAP value
+20,B,resprate,0.271248757839203,SHAP value
+20,B,o2sat,-0.0839679911732674,SHAP value
+20,B,sbp,-0.187287598848343,SHAP value
+20,B,dbp,-0.0324162766337395,SHAP value
+20,B,pain,-0.0411601662635803,SHAP value
+20,B,arrival_hour,0.0516853332519531,SHAP value
+20,B,male,0.113044261932373,SHAP value
+20,B,ambulance,0.916649103164673,SHAP value
+20,B,weekend,0.00570567464455962,SHAP value
+20,B,cc_group,0.233937379947747,SHAP value
+20,A,,0.902250289916992,predicted probability
+20,B,,0.507678925991058,predicted probability
+20,,age,0.526056983175825,"mean |SHAP|, explained visits"
+20,,acuity,0.31881644442551,"mean |SHAP|, explained visits"
+20,,temperature_c,0.0936776903826944,"mean |SHAP|, explained visits"
+20,,heartrate,0.152118152698044,"mean |SHAP|, explained visits"
+20,,resprate,0.13980189899583,"mean |SHAP|, explained visits"
+20,,o2sat,0.0453644694582163,"mean |SHAP|, explained visits"
+20,,sbp,0.0598225101607861,"mean |SHAP|, explained visits"
+20,,dbp,0.0532039798412705,"mean |SHAP|, explained visits"
+20,,pain,0.129362265198414,"mean |SHAP|, explained visits"
+20,,arrival_hour,0.0694069632537936,"mean |SHAP|, explained visits"
+20,,male,0.103699792808234,"mean |SHAP|, explained visits"
+20,,ambulance,0.425972078691671,"mean |SHAP|, explained visits"
+20,,weekend,0.0115699977546435,"mean |SHAP|, explained visits"
+20,,cc_group,0.477018818989858,"mean |SHAP|, explained visits"
+21,A,age,1.02392864227295,SHAP value
+21,A,acuity,0.621231615543366,SHAP value
+21,A,temperature_c,0.427816241979599,SHAP value
+21,A,heartrate,0.250776380300522,SHAP value
+21,A,resprate,0.356134355068207,SHAP value
+21,A,o2sat,0.0334164462983608,SHAP value
+21,A,sbp,0.293340057134628,SHAP value
+21,A,dbp,0.223256483674049,SHAP value
+21,A,pain,-0.372959166765213,SHAP value
+21,A,arrival_hour,-0.0578166954219341,SHAP value
+21,A,male,-0.149842366576195,SHAP value
+21,A,ambulance,0.657242834568024,SHAP value
+21,A,weekend,0.0183966308832169,SHAP value
+21,A,cc_group,0.368433877869393,SHAP value
+21,B,age,-0.78676962852478,SHAP value
+21,B,acuity,0.842568457126617,SHAP value
+21,B,temperature_c,-0.130483359098434,SHAP value
+21,B,heartrate,0.578852891921997,SHAP value
+21,B,resprate,0.413836598396301,SHAP value
+21,B,o2sat,-0.115189261734486,SHAP value
+21,B,sbp,-0.0317266657948494,SHAP value
+21,B,dbp,-0.0597349554300308,SHAP value
+21,B,pain,-0.0730791166424751,SHAP value
+21,B,arrival_hour,0.0426836386322975,SHAP value
+21,B,male,0.0915913730859756,SHAP value
+21,B,ambulance,0.655035376548767,SHAP value
+21,B,weekend,0.00191896758042276,SHAP value
+21,B,cc_group,0.119223596790107,SHAP value
+21,A,,0.868510723114014,predicted probability
+21,B,,0.436156749725342,predicted probability
+21,,age,0.520887352128305,"mean |SHAP|, explained visits"
+21,,acuity,0.406942692064222,"mean |SHAP|, explained visits"
+21,,temperature_c,0.0967197326444557,"mean |SHAP|, explained visits"
+21,,heartrate,0.188715247257082,"mean |SHAP|, explained visits"
+21,,resprate,0.121243135942028,"mean |SHAP|, explained visits"
+21,,o2sat,0.0678535947637481,"mean |SHAP|, explained visits"
+21,,sbp,0.0739438442308002,"mean |SHAP|, explained visits"
+21,,dbp,0.0883356029768703,"mean |SHAP|, explained visits"
+21,,pain,0.118387549949997,"mean |SHAP|, explained visits"
+21,,arrival_hour,0.0470485351636348,"mean |SHAP|, explained visits"
+21,,male,0.0974728753142537,"mean |SHAP|, explained visits"
+21,,ambulance,0.337713622916669,"mean |SHAP|, explained visits"
+21,,weekend,0.0106435646424906,"mean |SHAP|, explained visits"
+21,,cc_group,0.434715631020395,"mean |SHAP|, explained visits"
+22,A,age,0.998007953166962,SHAP value
+22,A,acuity,0.660617709159851,SHAP value
+22,A,temperature_c,0.514575719833374,SHAP value
+22,A,heartrate,0.205545470118523,SHAP value
+22,A,resprate,0.611257493495941,SHAP value
+22,A,o2sat,0.195160433650017,SHAP value
+22,A,sbp,0.349104523658752,SHAP value
+22,A,dbp,0.186762169003487,SHAP value
+22,A,pain,-0.326788067817688,SHAP value
+22,A,arrival_hour,0.0848048999905586,SHAP value
+22,A,male,-0.0859337225556374,SHAP value
+22,A,ambulance,0.609717905521393,SHAP value
+22,A,weekend,0.0107530327513814,SHAP value
+22,A,cc_group,0.273538140580058,SHAP value
+22,B,age,-0.55139821767807,SHAP value
+22,B,acuity,0.966188251972198,SHAP value
+22,B,temperature_c,-0.137407094240189,SHAP value
+22,B,heartrate,0.728493392467499,SHAP value
+22,B,resprate,0.556188046932221,SHAP value
+22,B,o2sat,-0.082501545548439,SHAP value
+22,B,sbp,-0.00358759658411145,SHAP value
+22,B,dbp,-0.0338147431612015,SHAP value
+22,B,pain,-0.154903113842011,SHAP value
+22,B,arrival_hour,0.0872762128710747,SHAP value
+22,B,male,0.0488840341567993,SHAP value
+22,B,ambulance,0.825288116931915,SHAP value
+22,B,weekend,0.00894761178642511,SHAP value
+22,B,cc_group,0.0720814813976176,SHAP value
+22,A,,0.922838449478149,predicted probability
+22,B,,0.628121316432953,predicted probability
+22,,age,0.543666415199471,"mean |SHAP|, explained visits"
+22,,acuity,0.381643246569371,"mean |SHAP|, explained visits"
+22,,temperature_c,0.121582943973579,"mean |SHAP|, explained visits"
+22,,heartrate,0.149365513597235,"mean |SHAP|, explained visits"
+22,,resprate,0.213187670964958,"mean |SHAP|, explained visits"
+22,,o2sat,0.0887174281600442,"mean |SHAP|, explained visits"
+22,,sbp,0.0757199853354349,"mean |SHAP|, explained visits"
+22,,dbp,0.0682439906771636,"mean |SHAP|, explained visits"
+22,,pain,0.105991986208956,"mean |SHAP|, explained visits"
+22,,arrival_hour,0.0648531638559964,"mean |SHAP|, explained visits"
+22,,male,0.0656862075430689,"mean |SHAP|, explained visits"
+22,,ambulance,0.360535723595619,"mean |SHAP|, explained visits"
+22,,weekend,0.0104363138384189,"mean |SHAP|, explained visits"
+22,,cc_group,0.450693584077603,"mean |SHAP|, explained visits"
+23,A,age,0.960095226764679,SHAP value
+23,A,acuity,0.59162974357605,SHAP value
+23,A,temperature_c,0.383933246135712,SHAP value
+23,A,heartrate,0.231310129165649,SHAP value
+23,A,resprate,0.401573538780212,SHAP value
+23,A,o2sat,0.0684361755847931,SHAP value
+23,A,sbp,0.306651413440704,SHAP value
+23,A,dbp,0.0762817040085793,SHAP value
+23,A,pain,-0.188137471675873,SHAP value
+23,A,arrival_hour,0.133706882596016,SHAP value
+23,A,male,-0.0717308223247528,SHAP value
+23,A,ambulance,0.597385346889496,SHAP value
+23,A,weekend,0.00515062687918544,SHAP value
+23,A,cc_group,0.3663475021458,SHAP value
+23,B,age,-0.607678413391113,SHAP value
+23,B,acuity,0.675473928451538,SHAP value
+23,B,temperature_c,-0.129898130893707,SHAP value
+23,B,heartrate,0.608123540878296,SHAP value
+23,B,resprate,0.331442564725876,SHAP value
+23,B,o2sat,-0.185648187994957,SHAP value
+23,B,sbp,-0.141237705945969,SHAP value
+23,B,dbp,-0.0352663546800613,SHAP value
+23,B,pain,-0.0521131865680218,SHAP value
+23,B,arrival_hour,0.0241508185863495,SHAP value
+23,B,male,0.0804351940751076,SHAP value
+23,B,ambulance,0.748710572719574,SHAP value
+23,B,weekend,0.00660261372104287,SHAP value
+23,B,cc_group,0.0936305663199164,SHAP value
+23,A,,0.890441656112671,predicted probability
+23,B,,0.413226068019867,predicted probability
+23,,age,0.525362801356319,"mean |SHAP|, explained visits"
+23,,acuity,0.424452263614586,"mean |SHAP|, explained visits"
+23,,temperature_c,0.0802277166262306,"mean |SHAP|, explained visits"
+23,,heartrate,0.153319705343137,"mean |SHAP|, explained visits"
+23,,resprate,0.161029074694994,"mean |SHAP|, explained visits"
+23,,o2sat,0.080459548375615,"mean |SHAP|, explained visits"
+23,,sbp,0.0868144882264326,"mean |SHAP|, explained visits"
+23,,dbp,0.0525337495110664,"mean |SHAP|, explained visits"
+23,,pain,0.0716062771041941,"mean |SHAP|, explained visits"
+23,,arrival_hour,0.0482963190086623,"mean |SHAP|, explained visits"
+23,,male,0.0846341565650708,"mean |SHAP|, explained visits"
+23,,ambulance,0.356906153540115,"mean |SHAP|, explained visits"
+23,,weekend,0.0139103543791999,"mean |SHAP|, explained visits"
+23,,cc_group,0.459198971186612,"mean |SHAP|, explained visits"
+24,A,age,1.03335416316986,SHAP value
+24,A,acuity,0.699909806251526,SHAP value
+24,A,temperature_c,0.687910616397858,SHAP value
+24,A,heartrate,0.0485835932195187,SHAP value
+24,A,resprate,0.324333220720291,SHAP value
+24,A,o2sat,0.17824549973011,SHAP value
+24,A,sbp,0.366354435682297,SHAP value
+24,A,dbp,0.178768634796143,SHAP value
+24,A,pain,-0.317672997713089,SHAP value
+24,A,arrival_hour,0.000583687098696828,SHAP value
+24,A,male,-0.102815128862858,SHAP value
+24,A,ambulance,0.730664730072022,SHAP value
+24,A,weekend,-0.00803175196051598,SHAP value
+24,A,cc_group,0.343430326378439,SHAP value
+24,B,age,-0.691994190216065,SHAP value
+24,B,acuity,0.702922165393829,SHAP value
+24,B,temperature_c,-0.137597844004631,SHAP value
+24,B,heartrate,0.305501848459244,SHAP value
+24,B,resprate,0.590387403964996,SHAP value
+24,B,o2sat,-0.154820039868355,SHAP value
+24,B,sbp,-0.212784022092819,SHAP value
+24,B,dbp,-0.0268886294215918,SHAP value
+24,B,pain,0.0380760803818703,SHAP value
+24,B,arrival_hour,0.00486786710098386,SHAP value
+24,B,male,0.0801922008395195,SHAP value
+24,B,ambulance,0.861493110656738,SHAP value
+24,B,weekend,0.00134335749316961,SHAP value
+24,B,cc_group,0.0828016810119152,SHAP value
+24,A,,0.911993980407715,predicted probability
+24,B,,0.405671328306198,predicted probability
+24,,age,0.557341559982323,"mean |SHAP|, explained visits"
+24,,acuity,0.315471530796664,"mean |SHAP|, explained visits"
+24,,temperature_c,0.0945224010348005,"mean |SHAP|, explained visits"
+24,,heartrate,0.153176362317805,"mean |SHAP|, explained visits"
+24,,resprate,0.216545199695926,"mean |SHAP|, explained visits"
+24,,o2sat,0.0964907484558779,"mean |SHAP|, explained visits"
+24,,sbp,0.0856129941537563,"mean |SHAP|, explained visits"
+24,,dbp,0.0557542776140737,"mean |SHAP|, explained visits"
+24,,pain,0.1109555263904,"mean |SHAP|, explained visits"
+24,,arrival_hour,0.06597002760395,"mean |SHAP|, explained visits"
+24,,male,0.0867812121068604,"mean |SHAP|, explained visits"
+24,,ambulance,0.423652988024755,"mean |SHAP|, explained visits"
+24,,weekend,0.0112525593315957,"mean |SHAP|, explained visits"
+24,,cc_group,0.458013522013263,"mean |SHAP|, explained visits"
+25,A,age,0.9715296626091,SHAP value
+25,A,acuity,0.758059203624725,SHAP value
+25,A,temperature_c,0.638648808002472,SHAP value
+25,A,heartrate,0.152200192213058,SHAP value
+25,A,resprate,0.457217574119568,SHAP value
+25,A,o2sat,0.281133472919464,SHAP value
+25,A,sbp,0.259288221597672,SHAP value
+25,A,dbp,0.247904881834984,SHAP value
+25,A,pain,-0.401398330926895,SHAP value
+25,A,arrival_hour,0.0264054778963327,SHAP value
+25,A,male,-0.0438121929764748,SHAP value
+25,A,ambulance,0.653321206569672,SHAP value
+25,A,weekend,0.00191805022768676,SHAP value
+25,A,cc_group,0.43987430605921,SHAP value
+25,B,age,-0.627344250679016,SHAP value
+25,B,acuity,0.867571473121643,SHAP value
+25,B,temperature_c,-0.0769976675510407,SHAP value
+25,B,heartrate,0.461179316043854,SHAP value
+25,B,resprate,0.367997616529465,SHAP value
+25,B,o2sat,-0.150161802768707,SHAP value
+25,B,sbp,-0.0765756443142891,SHAP value
+25,B,dbp,-0.120200127363205,SHAP value
+25,B,pain,-0.0551469251513481,SHAP value
+25,B,arrival_hour,0.075317993760109,SHAP value
+25,B,male,0.0747489109635353,SHAP value
+25,B,ambulance,0.566355586051941,SHAP value
+25,B,weekend,0.00390422320924699,SHAP value
+25,B,cc_group,0.125750663974031,SHAP value
+25,A,,0.934513509273529,predicted probability
+25,B,,0.413938224315643,predicted probability
+25,,age,0.533095492680139,"mean |SHAP|, explained visits"
+25,,acuity,0.4211129911827,"mean |SHAP|, explained visits"
+25,,temperature_c,0.0953964477836506,"mean |SHAP|, explained visits"
+25,,heartrate,0.165123660508103,"mean |SHAP|, explained visits"
+25,,resprate,0.117417435345503,"mean |SHAP|, explained visits"
+25,,o2sat,0.0906277811784933,"mean |SHAP|, explained visits"
+25,,sbp,0.0757451458580385,"mean |SHAP|, explained visits"
+25,,dbp,0.0860594172256509,"mean |SHAP|, explained visits"
+25,,pain,0.120262556188355,"mean |SHAP|, explained visits"
+25,,arrival_hour,0.0661214220652549,"mean |SHAP|, explained visits"
+25,,male,0.0781060033916564,"mean |SHAP|, explained visits"
+25,,ambulance,0.363456842940679,"mean |SHAP|, explained visits"
+25,,weekend,0.00720440981538981,"mean |SHAP|, explained visits"
+25,,cc_group,0.470791793803374,"mean |SHAP|, explained visits"
+26,A,age,1.11222684383392,SHAP value
+26,A,acuity,0.473556369543076,SHAP value
+26,A,temperature_c,0.388367176055908,SHAP value
+26,A,heartrate,0.289477080106735,SHAP value
+26,A,resprate,0.653120279312134,SHAP value
+26,A,o2sat,0.18881393969059,SHAP value
+26,A,sbp,0.217676803469658,SHAP value
+26,A,dbp,0.36691552400589,SHAP value
+26,A,pain,-0.256107658147812,SHAP value
+26,A,arrival_hour,0.00364529993385077,SHAP value
+26,A,male,-0.0958128049969673,SHAP value
+26,A,ambulance,0.485513985157013,SHAP value
+26,A,weekend,-0.00961986649781466,SHAP value
+26,A,cc_group,0.308568543492584,SHAP value
+26,B,age,-0.799984812736511,SHAP value
+26,B,acuity,0.665392935276032,SHAP value
+26,B,temperature_c,-0.143254667520523,SHAP value
+26,B,heartrate,0.594366550445557,SHAP value
+26,B,resprate,0.318777650594711,SHAP value
+26,B,o2sat,-0.162350535392761,SHAP value
+26,B,sbp,-0.127739250659943,SHAP value
+26,B,dbp,-0.103425651788712,SHAP value
+26,B,pain,-0.111409060657024,SHAP value
+26,B,arrival_hour,0.0730389431118965,SHAP value
+26,B,male,0.08791833370924,SHAP value
+26,B,ambulance,0.63272887468338,SHAP value
+26,B,weekend,-0.00345065444707871,SHAP value
+26,B,cc_group,0.201172062545083,SHAP value
+26,A,,0.903799712657928,predicted probability
+26,B,,0.317695140838623,predicted probability
+26,,age,0.534365182216151,"mean |SHAP|, explained visits"
+26,,acuity,0.284775147889108,"mean |SHAP|, explained visits"
+26,,temperature_c,0.0880169161676186,"mean |SHAP|, explained visits"
+26,,heartrate,0.204316743321493,"mean |SHAP|, explained visits"
+26,,resprate,0.144579810106252,"mean |SHAP|, explained visits"
+26,,o2sat,0.0849027746701459,"mean |SHAP|, explained visits"
+26,,sbp,0.0821718290046645,"mean |SHAP|, explained visits"
+26,,dbp,0.109701616201798,"mean |SHAP|, explained visits"
+26,,pain,0.123871843014337,"mean |SHAP|, explained visits"
+26,,arrival_hour,0.0558593519796735,"mean |SHAP|, explained visits"
+26,,male,0.0965171296500473,"mean |SHAP|, explained visits"
+26,,ambulance,0.312128099292646,"mean |SHAP|, explained visits"
+26,,weekend,0.0057338096424463,"mean |SHAP|, explained visits"
+26,,cc_group,0.508665222047176,"mean |SHAP|, explained visits"
+27,A,age,1.05339765548706,SHAP value
+27,A,acuity,0.642863392829895,SHAP value
+27,A,temperature_c,0.424006134271622,SHAP value
+27,A,heartrate,0.252778768539429,SHAP value
+27,A,resprate,0.281905263662338,SHAP value
+27,A,o2sat,0.296888142824173,SHAP value
+27,A,sbp,0.282121926546097,SHAP value
+27,A,dbp,0.140379264950752,SHAP value
+27,A,pain,-0.309267491102219,SHAP value
+27,A,arrival_hour,0.153299197554588,SHAP value
+27,A,male,-0.13453608751297,SHAP value
+27,A,ambulance,0.800751984119415,SHAP value
+27,A,weekend,-0.00310629606246948,SHAP value
+27,A,cc_group,0.315960646606982,SHAP value
+27,B,age,-0.388404756784439,SHAP value
+27,B,acuity,0.863018214702606,SHAP value
+27,B,temperature_c,-0.122896105051041,SHAP value
+27,B,heartrate,0.728411436080933,SHAP value
+27,B,resprate,0.409861475229263,SHAP value
+27,B,o2sat,-0.190531611442566,SHAP value
+27,B,sbp,-0.0615458637475967,SHAP value
+27,B,dbp,0.0250369012355804,SHAP value
+27,B,pain,0.046429805457592,SHAP value
+27,B,arrival_hour,0.103522911667824,SHAP value
+27,B,male,0.172542110085487,SHAP value
+27,B,ambulance,0.845869243144989,SHAP value
+27,B,weekend,0.00851980410516262,SHAP value
+27,B,cc_group,0.205469660402741,SHAP value
+27,A,,0.917052030563354,predicted probability
+27,B,,0.700737118721008,predicted probability
+27,,age,0.526634458747852,"mean |SHAP|, explained visits"
+27,,acuity,0.328352815033216,"mean |SHAP|, explained visits"
+27,,temperature_c,0.0925414951330782,"mean |SHAP|, explained visits"
+27,,heartrate,0.155433412232728,"mean |SHAP|, explained visits"
+27,,resprate,0.152184500555058,"mean |SHAP|, explained visits"
+27,,o2sat,0.115476659192698,"mean |SHAP|, explained visits"
+27,,sbp,0.0785784038220226,"mean |SHAP|, explained visits"
+27,,dbp,0.0453343021680881,"mean |SHAP|, explained visits"
+27,,pain,0.0812311218530271,"mean |SHAP|, explained visits"
+27,,arrival_hour,0.062370619782082,"mean |SHAP|, explained visits"
+27,,male,0.134531504289984,"mean |SHAP|, explained visits"
+27,,ambulance,0.383042639043466,"mean |SHAP|, explained visits"
+27,,weekend,0.0104517437454192,"mean |SHAP|, explained visits"
+27,,cc_group,0.482460671716949,"mean |SHAP|, explained visits"
+28,A,age,0.980624675750732,SHAP value
+28,A,acuity,0.510277926921845,SHAP value
+28,A,temperature_c,0.354197919368744,SHAP value
+28,A,heartrate,0.261025041341782,SHAP value
+28,A,resprate,0.452152818441391,SHAP value
+28,A,o2sat,0.261710375547409,SHAP value
+28,A,sbp,0.236234650015831,SHAP value
+28,A,dbp,0.242161735892296,SHAP value
+28,A,pain,-0.311745345592499,SHAP value
+28,A,arrival_hour,-0.0714253559708595,SHAP value
+28,A,male,-0.0331705659627914,SHAP value
+28,A,ambulance,0.644214689731598,SHAP value
+28,A,weekend,0.0097925029695034,SHAP value
+28,A,cc_group,0.381586488627363,SHAP value
+28,B,age,-0.641327679157257,SHAP value
+28,B,acuity,0.793431222438812,SHAP value
+28,B,temperature_c,-0.0844050496816635,SHAP value
+28,B,heartrate,0.5930016040802,SHAP value
+28,B,resprate,0.442124605178833,SHAP value
+28,B,o2sat,-0.131828725337982,SHAP value
+28,B,sbp,-0.108158066868782,SHAP value
+28,B,dbp,-0.0957322120666504,SHAP value
+28,B,pain,-0.0868202671408653,SHAP value
+28,B,arrival_hour,0.0823896378278732,SHAP value
+28,B,male,0.148446962237358,SHAP value
+28,B,ambulance,0.851946413516998,SHAP value
+28,B,weekend,0.0102790370583534,SHAP value
+28,B,cc_group,0.110513113279012,SHAP value
+28,A,,0.888552010059357,predicted probability
+28,B,,0.510562896728516,predicted probability
+28,,age,0.478467495805259,"mean |SHAP|, explained visits"
+28,,acuity,0.375282093857678,"mean |SHAP|, explained visits"
+28,,temperature_c,0.0820572003269854,"mean |SHAP|, explained visits"
+28,,heartrate,0.179559477623991,"mean |SHAP|, explained visits"
+28,,resprate,0.162956201234519,"mean |SHAP|, explained visits"
+28,,o2sat,0.112275739326899,"mean |SHAP|, explained visits"
+28,,sbp,0.0788659644790398,"mean |SHAP|, explained visits"
+28,,dbp,0.0740757300064632,"mean |SHAP|, explained visits"
+28,,pain,0.090244570706135,"mean |SHAP|, explained visits"
+28,,arrival_hour,0.0653984388307432,"mean |SHAP|, explained visits"
+28,,male,0.0847090517092114,"mean |SHAP|, explained visits"
+28,,ambulance,0.38134929032072,"mean |SHAP|, explained visits"
+28,,weekend,0.0118943469572275,"mean |SHAP|, explained visits"
+28,,cc_group,0.467199423664244,"mean |SHAP|, explained visits"
+29,A,age,1.05411088466644,SHAP value
+29,A,acuity,0.696286976337433,SHAP value
+29,A,temperature_c,0.323364913463593,SHAP value
+29,A,heartrate,0.289789438247681,SHAP value
+29,A,resprate,0.307425051927567,SHAP value
+29,A,o2sat,0.161186933517456,SHAP value
+29,A,sbp,0.446582347154617,SHAP value
+29,A,dbp,0.426454037427902,SHAP value
+29,A,pain,-0.171811386942863,SHAP value
+29,A,arrival_hour,0.120982713997364,SHAP value
+29,A,male,-0.0517997145652771,SHAP value
+29,A,ambulance,0.606890141963959,SHAP value
+29,A,weekend,0.0069125578738749,SHAP value
+29,A,cc_group,0.410051086932072,SHAP value
+29,B,age,-0.601946294307709,SHAP value
+29,B,acuity,0.854141235351563,SHAP value
+29,B,temperature_c,-0.0648932084441185,SHAP value
+29,B,heartrate,0.716299533843994,SHAP value
+29,B,resprate,0.568553328514099,SHAP value
+29,B,o2sat,-0.0848812684416771,SHAP value
+29,B,sbp,-0.103563405573368,SHAP value
+29,B,dbp,-0.078297883272171,SHAP value
+29,B,pain,-0.0958563536405563,SHAP value
+29,B,arrival_hour,0.036511804908514,SHAP value
+29,B,male,0.110696941614151,SHAP value
+29,B,ambulance,0.82160085439682,SHAP value
+29,B,weekend,0.00962423533201218,SHAP value
+29,B,cc_group,0.159099924378097,SHAP value
+29,A,,0.945576250553131,predicted probability
+29,B,,0.616722524166107,predicted probability
+29,,age,0.567221580510781,"mean |SHAP|, explained visits"
+29,,acuity,0.369010304806635,"mean |SHAP|, explained visits"
+29,,temperature_c,0.0650399368006737,"mean |SHAP|, explained visits"
+29,,heartrate,0.174496789237481,"mean |SHAP|, explained visits"
+29,,resprate,0.137163887667361,"mean |SHAP|, explained visits"
+29,,o2sat,0.0853631447263886,"mean |SHAP|, explained visits"
+29,,sbp,0.0767774405715283,"mean |SHAP|, explained visits"
+29,,dbp,0.0815546807640715,"mean |SHAP|, explained visits"
+29,,pain,0.103531666549314,"mean |SHAP|, explained visits"
+29,,arrival_hour,0.0538936714660491,"mean |SHAP|, explained visits"
+29,,male,0.0811478925401017,"mean |SHAP|, explained visits"
+29,,ambulance,0.35547980317506,"mean |SHAP|, explained visits"
+29,,weekend,0.00925817683215415,"mean |SHAP|, explained visits"
+29,,cc_group,0.469296239012727,"mean |SHAP|, explained visits"
+30,A,age,1.02743256092072,SHAP value
+30,A,acuity,0.61902916431427,SHAP value
+30,A,temperature_c,0.473732680082321,SHAP value
+30,A,heartrate,0.303715020418167,SHAP value
+30,A,resprate,0.527571558952332,SHAP value
+30,A,o2sat,0.257680714130402,SHAP value
+30,A,sbp,0.448202759027481,SHAP value
+30,A,dbp,0.239736661314964,SHAP value
+30,A,pain,-0.103092111647129,SHAP value
+30,A,arrival_hour,0.143097519874573,SHAP value
+30,A,male,-0.0775339007377625,SHAP value
+30,A,ambulance,0.686814844608307,SHAP value
+30,A,weekend,0.011397342197597,SHAP value
+30,A,cc_group,0.342206368484767,SHAP value
+30,B,age,-0.743985891342163,SHAP value
+30,B,acuity,0.644157886505127,SHAP value
+30,B,temperature_c,-0.091384656727314,SHAP value
+30,B,heartrate,0.395253241062164,SHAP value
+30,B,resprate,0.50919646024704,SHAP value
+30,B,o2sat,-0.104252569377422,SHAP value
+30,B,sbp,-0.0930790305137634,SHAP value
+30,B,dbp,-0.0727176740765572,SHAP value
+30,B,pain,-0.0477619171142578,SHAP value
+30,B,arrival_hour,0.079611286520958,SHAP value
+30,B,male,0.107272878289223,SHAP value
+30,B,ambulance,0.768594801425934,SHAP value
+30,B,weekend,0.021373488008976,SHAP value
+30,B,cc_group,0.193615724419942,SHAP value
+30,A,,0.955158829689026,predicted probability
+30,B,,0.431594759225845,predicted probability
+30,,age,0.552818908936767,"mean |SHAP|, explained visits"
+30,,acuity,0.332014291532246,"mean |SHAP|, explained visits"
+30,,temperature_c,0.0866447795174278,"mean |SHAP|, explained visits"
+30,,heartrate,0.182400668063752,"mean |SHAP|, explained visits"
+30,,resprate,0.138632849385291,"mean |SHAP|, explained visits"
+30,,o2sat,0.0841672326150348,"mean |SHAP|, explained visits"
+30,,sbp,0.0779090531538852,"mean |SHAP|, explained visits"
+30,,dbp,0.0890341338380762,"mean |SHAP|, explained visits"
+30,,pain,0.0759046101665282,"mean |SHAP|, explained visits"
+30,,arrival_hour,0.0627630585398606,"mean |SHAP|, explained visits"
+30,,male,0.114255070010284,"mean |SHAP|, explained visits"
+30,,ambulance,0.346391005969774,"mean |SHAP|, explained visits"
+30,,weekend,0.0278973750233757,"mean |SHAP|, explained visits"
+30,,cc_group,0.479136194277496,"mean |SHAP|, explained visits"

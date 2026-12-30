@@ -1,0 +1,6 @@
+model,auroc_validation
+main,0.813546498342867
+with number of tests during the visit (leak),0.857925610283192
+shuffled outcome (null),0.499610734187682
+"shuffled outcome (null), in its own training visits",0.74172644897886
+"shuffled outcome (null), against the real outcomes of the validation visits",0.474596000196503

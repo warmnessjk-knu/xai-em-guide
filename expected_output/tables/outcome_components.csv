@@ -1,0 +1,5 @@
+partition,n,events,events_admitted_to_this_hospital,events_transfer_only,transfer_only_pct_of_events
+train,26945,3865,3073,792,20.5
+valid,15198,2653,2173,480,18.1
+test,14218,2382,1892,490,20.6
+all,56361,8900,7138,1762,19.8

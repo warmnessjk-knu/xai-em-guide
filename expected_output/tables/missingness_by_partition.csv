@@ -1,0 +1,15 @@
+feature,label,all,train,valid,test
+age,Age (years),0,0,0,0
+acuity,Triage level (1-5),29.2,27.3,31.1,30.7
+temperature_c,Temperature (°C),6.1,5.9,6.7,6
+heartrate,Heart rate (/min),6.5,6,8,5.7
+resprate,Respiratory rate (/min),5.1,4.4,6.8,4.8
+o2sat,Oxygen saturation (%),5.8,5.6,6.9,5.1
+sbp,Systolic BP (mmHg),3.7,2.9,5.2,3.5
+dbp,Diastolic BP (mmHg),3.8,2.9,5.4,3.7
+pain,Pain score (0-10),30.6,28.6,32.8,32.3
+arrival_hour,Hour of arrival,2.4,1.8,2,3.8
+male,Male sex,0,0,0,0
+ambulance,Arrival by ambulance,2.8,2.4,3.4,3
+weekend,Weekend arrival,0,0,0,0
+cc_group,Reason for visit,0.2,0.1,0.3,0.1

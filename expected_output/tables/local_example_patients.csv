@@ -1,0 +1,3 @@
+patient,age,male,ambulance,acuity,cc_group,temperature_c,heartrate,resprate,o2sat,sbp,dbp,pain,arrival_hour,weekend,log_odds,probability
+A,81,0,1,2,dyspnea,37.9,100,24,93,104,58,2,4,0,2.09488877223339,0.89040540105659
+B,32,1,1,2,chest_pain,36.8,124,22,98,148,88,7,14,0,-0.348695541986672,0.413698784453537

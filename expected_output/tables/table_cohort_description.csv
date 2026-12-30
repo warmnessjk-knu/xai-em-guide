@@ -1,0 +1,10 @@
+variable,all,train,valid,test
+"Visits, n","56,361","26,945","15,198","14,218"
+Admitted or transferred,15.8%,14.3%,17.5%,16.8%
+"Age, median (IQR)",45 (30-62),45 (30-61),46 (31-62),46 (31-63)
+Male sex,43.6%,43.2%,43.6%,44.3%
+"Arrival by ambulance, of visits with known mode",19.0%,18.7%,19.6%,19.1%
+"Triage level 1-2, of visits with a level",15.4%,13.9%,16.6%,17.2%
+"Heart rate, median (IQR)",85 (74-96),84 (74-96),85 (74-97),85 (74-97)
+"Systolic BP, median (IQR)",135 (121-151),135 (121-150),135 (121-151),135 (121-151)
+Any of five vital signs missing,13.8%,13.7%,14.9%,12.9%

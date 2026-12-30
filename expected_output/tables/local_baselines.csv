@@ -1,0 +1,5 @@
+quantity,value
+"TreeSHAP baseline as returned by xgboost, log-odds",-1.80365335941315
+"TreeSHAP baseline, as a probability",0.141406925496064
+mean predicted log-odds of the training visits,-2.4158451947417
+mean predicted probability of the training visits,0.143414883080907

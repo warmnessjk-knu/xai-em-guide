@@ -1,0 +1,11 @@
+triage_level,arrival,n,median_shap
+1,Not by ambulance,65,-0.224940210580826
+1,By ambulance,73,0.649493753910065
+2,Not by ambulance,1030,-0.224248558282852
+2,By ambulance,537,0.617385447025299
+3,Not by ambulance,4365,-0.231264114379883
+3,By ambulance,1125,0.648861885070801
+4,Not by ambulance,2467,-0.285291373729706
+4,By ambulance,208,0.836630910634995
+5,Not by ambulance,336,-0.277675375342369
+5,By ambulance,47,0.840736627578735
