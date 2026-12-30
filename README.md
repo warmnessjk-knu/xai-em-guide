@@ -117,4 +117,4 @@ Code: MIT (see `LICENSE`). The data are not part of this repository (see `DATA-N
 figures and tables in `expected_output/` are those of the article; their reuse follows the license
 of the article once it is published.
 
-An AI coding assistant was used in drafting this code; see the Acknowledgments of the article.
+An AI coding assistant was used in analysing this code; see the Acknowledgments of the article.
